@@ -1,0 +1,32 @@
+name: loyaltylens
+version: "1.0.0"
+config-version: 2
+profile: loyaltylens
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+target-path: target
+clean-targets: [target, dbt_packages]
+
+vars:
+  # "today" for the synthetic world. Data is complete through the day before.
+  as_of_date: "2026-11-01"
+
+models:
+  loyaltylens:
+    +persist_docs: {relation: true, columns: true}   # column comments land in Unity Catalog
+    staging:
+      +schema: silver
+      +materialized: view
+    intermediate:
+      +schema: silver
+      +materialized: view
+    marts:
+      +schema: gold
+      +materialized: table
+
+seeds:
+  loyaltylens:
+    +schema: gold

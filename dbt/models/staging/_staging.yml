@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: stg_merchants
+    columns:
+      - name: merchant_id
+        tests: [unique, not_null]
+      - name: plan_tier
+        tests:
+          - accepted_values: {arguments: {values: [Starter, Growth, Enterprise]}}
+      - name: pos_integration
+        tests:
+          - accepted_values: {arguments: {values: [pos_integrated, manual]}}
+  - name: stg_contracts
+    columns:
+      - name: contract_id
+        tests: [unique, not_null]
+      - name: merchant_id
+        tests:
+          - relationships: {arguments: {to: ref('stg_merchants'), field: merchant_id}}
+      - name: contract_status
+        tests:
+          - accepted_values: {arguments: {values: [active, renewed, cancelled]}}
+  - name: stg_invoices
+    columns:
+      - name: invoice_id
+        tests: [unique, not_null]
+      - name: merchant_id
+        tests:
+          - relationships: {arguments: {to: ref('stg_merchants'), field: merchant_id}}
+  - name: stg_daily_activity
+    columns:
+      - name: merchant_id
+        tests: [not_null]
+  - name: stg_portal_sessions
+    columns:
+      - name: session_id
+        tests: [unique, not_null]
+  - name: stg_support_tickets
+    columns:
+      - name: ticket_id
+        tests: [unique, not_null]
+      - name: csat_score
+        tests:
+          - accepted_values: {arguments: {values: [1, 2, 3, 4, 5], quote: false}}

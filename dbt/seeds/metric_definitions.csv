@@ -1,0 +1,9 @@
+metric,stakeholder,definition,formula,model
+MRR,CFO,Monthly recurring subscription revenue billed to merchants in a closed month,sum(invoice mrr_amount) for the month,fct_mrr_movements
+ARR,CFO,Annualised recurring revenue,MRR x 12,mart_retention_monthly
+GRR (TTM),CFO,Share of revenue from merchants paying 12 months ago that is kept; expansion is capped so it cannot hide churn,sum(min(MRR now; MRR 12m ago)) / sum(MRR 12m ago) over merchants paying 12m ago,mart_retention_monthly
+NRR (TTM),CFO,Revenue today from the merchants paying 12 months ago including expansion and contraction,sum(MRR now) / sum(MRR 12m ago) over merchants paying 12m ago,mart_retention_monthly
+Logo churn rate,VP Customer Success,Share of merchants that stop paying in a month,churned merchants / merchants paying at start of month,mart_retention_monthly
+Time-to-value,VP Customer Success,Days from signup to the merchant's first gift card sale,first_sale_date - signup_date,dim_merchants
+Health score,Account Managers,0-100 score of how a merchant is trending,35% usage + 25% engagement + 25% support + 15% adoption,mart_merchant_health
+Renewal risk,VP Customer Success,Risk band for renewals due in the next 90 days,High = At Risk tier; Medium = Watch; Low = Healthy,mart_renewal_risk

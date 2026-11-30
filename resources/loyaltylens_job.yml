@@ -1,0 +1,40 @@
+resources:
+  jobs:
+    loyaltylens_pipeline:
+      name: loyaltylens-pipeline
+      description: Raw Parquet -> bronze Delta -> dbt silver/gold -> Salesforce reverse ETL
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"
+        timezone_id: Asia/Jakarta
+        pause_status: PAUSED   # unpause once the MVP is stable
+      environments:
+        - environment_key: default
+          spec:
+            client: "2"
+            dependencies:
+              - dbt-databricks>=1.10,<2.0
+              - simple-salesforce>=1.12
+      tasks:
+        - task_key: ingest_bronze
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/ingest/load_bronze.py
+            parameters: ["--catalog", "${var.catalog}"]
+
+        - task_key: dbt_build
+          depends_on: [{task_key: ingest_bronze}]
+          environment_key: default
+          dbt_task:
+            project_directory: ../dbt
+            commands:
+              - dbt build   # Databricks generates the profile (target: databricks_cluster)
+            warehouse_id: ${var.warehouse_id}
+            catalog: ${var.catalog}
+            schema: gold
+
+        - task_key: reverse_etl_salesforce
+          depends_on: [{task_key: dbt_build}]
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/reverse_etl/push_to_salesforce.py
+            parameters: ["--catalog", "${var.catalog}", "--apply"]

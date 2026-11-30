@@ -1,0 +1,6 @@
+ttv_bucket,merchants,reached_first_renewal,churned_at_first_renewal,first_renewal_churn_rate,median_ttv_days
+Not activated,6,0.0,0.0,,
+31-45 days,54,35.0,10.0,0.2857142857142857,37.5
+0-14 days,161,93.0,15.0,0.16129032258064516,9.0
+46+ days,53,32.0,11.0,0.34375,69.0
+15-30 days,126,79.0,19.0,0.24050632911392406,22.0

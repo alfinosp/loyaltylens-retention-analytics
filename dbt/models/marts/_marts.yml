@@ -1,0 +1,86 @@
+version: 2
+
+models:
+  - name: dim_merchants
+    description: One row per merchant with lifecycle attributes (status, time-to-value, renewal dates).
+    columns:
+      - name: merchant_id
+        tests: [unique, not_null]
+      - name: status
+        tests:
+          - accepted_values: {arguments: {values: [active, churned]}}
+
+  - name: fct_mrr_movements
+    description: Merchant x month MRR with movement type (new, expansion, contraction, churn, flat, reactivation).
+    columns:
+      - name: movement_type
+        tests:
+          - accepted_values: {arguments: {values: [new, expansion, contraction, churn, flat, reactivation]}}
+
+  - name: mart_retention_monthly
+    description: Company MRR bridge and trailing-12-month GRR / NRR. Answers the CFO's "one number".
+    columns:
+      - name: month
+        tests: [unique, not_null]
+      - name: grr_ttm
+        description: Gross revenue retention, trailing 12 months. Expansion capped, so it can never exceed 100%.
+      - name: nrr_ttm
+        description: Net revenue retention, trailing 12 months. Includes expansion.
+
+  - name: mart_merchant_health
+    description: >
+      Health score (0-100) for every active merchant plus the features behind it.
+      Feeds the Salesforce reverse ETL and is the documented, AI-ready feature table.
+    columns:
+      - name: merchant_id
+        description: LoyaltyCo merchant identifier (also the Salesforce external ID).
+        tests: [unique, not_null]
+      - name: sales_last_30d
+        description: Gift card sales amount (CAD) in the 30 days before the as-of date.
+      - name: sales_baseline_30d
+        description: Average 30-day gift card sales over the 90 days before the last 30 days.
+      - name: sessions_last_30d
+        description: Merchant portal sessions in the last 30 days.
+      - name: sessions_baseline_30d
+        description: Average 30-day portal sessions over the 90 days before the last 30 days.
+      - name: negative_tickets_last_90d
+        description: Billing, bug, integration and cancellation tickets in the last 90 days.
+      - name: avg_csat_last_90d
+        description: Average CSAT (1-5) on tickets created in the last 90 days. Null if none rated.
+      - name: has_cancellation_request
+        description: True if the merchant raised a cancellation request in the last 90 days.
+      - name: usage_score
+        description: 0-100. Recent gift card sales vs own baseline (flat = 100, -25% = 50, -50% or worse = 0).
+      - name: engagement_score
+        description: 0-100. Same trend scoring applied to portal sessions.
+      - name: support_score
+        description: 0-100. Penalised by negative tickets, low CSAT and cancellation requests.
+      - name: adoption_score
+        description: 0-100. Based on time-to-value (days from signup to first gift card sale).
+      - name: health_score
+        description: Weighted score = 35% usage + 25% engagement + 25% support + 15% adoption.
+        tests: [not_null]
+      - name: health_tier
+        description: Healthy (>= 70), Watch (45-69), At Risk (< 45).
+        tests:
+          - accepted_values: {arguments: {values: [Healthy, Watch, At Risk]}}
+      - name: primary_risk_driver
+        description: The lowest-scoring component, used to pick the recommended action.
+
+  - name: mart_renewal_risk
+    description: Active merchants renewing in the next 90 days with risk band and recommended action (VP Customer Success).
+    columns:
+      - name: merchant_id
+        tests: [unique, not_null]
+      - name: renewal_risk
+        tests:
+          - accepted_values: {arguments: {values: [High, Medium, Low]}}
+
+  - name: mart_ttv_cohorts
+    description: First-renewal churn rate by time-to-value bucket.
+    columns:
+      - name: ttv_bucket
+        tests: [unique, not_null]
+
+  - name: mart_merchant_monthly
+    description: Merchant x month trends for the Client 360 page.

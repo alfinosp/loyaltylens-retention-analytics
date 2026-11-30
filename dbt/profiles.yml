@@ -1,0 +1,18 @@
+# No secrets in here: everything comes from environment variables.
+# local      -> DuckDB file built by scripts/load_local_duckdb.py (used by CI and for fast iteration)
+# databricks -> Databricks Free Edition SQL warehouse (Unity Catalog)
+loyaltylens:
+  target: "{{ env_var('DBT_TARGET', 'local') }}"
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('LOYALTYLENS_DUCKDB', '../data/loyaltylens.duckdb') }}"
+      threads: 4
+    databricks:
+      type: databricks
+      catalog: "{{ env_var('LOYALTYLENS_CATALOG', 'loyaltylens') }}"
+      schema: gold
+      host: "{{ env_var('DATABRICKS_HOST', 'not-set.cloud.databricks.com') | replace('https://', '') }}"
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH', '/sql/1.0/warehouses/not-set') }}"
+      token: "{{ env_var('DATABRICKS_TOKEN', 'not-set') }}"
+      threads: 4

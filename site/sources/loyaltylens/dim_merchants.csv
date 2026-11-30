@@ -1,0 +1,401 @@
+merchant_id,merchant_name,industry,region,plan_tier,locations_count,pos_integration,account_manager,signup_date,signup_cohort,first_sale_date,time_to_value_days,ttv_bucket,current_mrr,current_arr,status,churn_month,next_renewal_date,first_renewal_outcome,tenure_days
+M0008,Blair Studio,Salon & Spa,Alberta,Starter,1,pos_integrated,Angie Henderson,2023-09-24,2023-Q3,2023-10-02,8,0-14 days,99.0,1188.0,active,,2027-09-24,renewed,1134
+M0012,Arnold Eatery,Restaurant,Atlantic,Starter,1,manual,Abigail Shaffer,2023-10-23,2023-Q4,2023-12-06,44,31-45 days,176.11,2113.32,active,,2027-10-23,renewed,1105
+M0013,Calderon Eatery,Restaurant,Quebec,Growth,5,pos_integrated,Noah Rhodes,2023-10-24,2023-Q4,2023-10-26,2,0-14 days,639.0,7668.0,active,,2027-10-24,renewed,1104
+M0014,Montgomery Cinema,Entertainment,Alberta,Growth,3,pos_integrated,Noah Rhodes,2023-10-29,2023-Q4,2023-11-07,9,0-14 days,0.0,0.0,churned,2026-10-01,,renewed,1099
+M0028,Clark Gym,Fitness,Atlantic,Enterprise,27,pos_integrated,Daniel Wagner,2024-01-24,2024-Q1,2024-01-30,6,0-14 days,2647.24,31766.88,active,,2027-01-24,renewed,1012
+M0030,Zuniga Grill,Restaurant,Quebec,Growth,5,manual,Daniel Wagner,2024-02-02,2024-Q1,2024-02-22,20,15-30 days,539.0,6468.0,active,,2027-02-02,renewed,1003
+M0039,Hawkins Salon,Salon & Spa,Quebec,Growth,2,manual,Noah Rhodes,2024-03-04,2024-Q1,2024-03-29,25,15-30 days,409.0,4908.0,active,,2027-03-04,renewed,972
+M0062,Robinson Cinema,Entertainment,British Columbia,Enterprise,33,pos_integrated,Gina Moore,2024-07-22,2024-Q3,2024-07-26,4,0-14 days,3548.29,42579.48,active,,2027-07-22,renewed,832
+M0127,Santos Eatery,Restaurant,Quebec,Enterprise,28,pos_integrated,Angie Henderson,2025-02-14,2025-Q1,2025-02-20,6,0-14 days,2878.48,34541.76,active,,2027-02-14,renewed,625
+M0153,Owens Bistro,Restaurant,Alberta,Growth,1,manual,Abigail Shaffer,2025-04-17,2025-Q2,2025-05-05,18,15-30 days,299.0,3588.0,active,,2027-04-17,renewed,563
+M0155,Nunez Boutique,Retail,Quebec,Starter,1,manual,Connie Lawrence,2025-05-02,2025-Q2,2025-05-27,25,15-30 days,199.0,2388.0,active,,2027-05-02,renewed,548
+M0169,Pierce Outfitters,Retail,Ontario,Growth,1,pos_integrated,Noah Rhodes,2025-05-30,2025-Q2,2025-06-10,11,0-14 days,408.57,4902.84,active,,2027-05-30,renewed,520
+M0174,House Eatery,Restaurant,Ontario,Growth,2,pos_integrated,Angie Henderson,2025-06-22,2025-Q2,2025-07-03,11,0-14 days,482.34,5788.08,active,,2027-06-22,renewed,497
+M0176,Martin Roasters,Cafe,Alberta,Enterprise,8,manual,Daniel Wagner,2025-06-26,2025-Q2,2025-08-14,49,46+ days,0.0,0.0,churned,2026-06-01,,churned,493
+M0181,Gray Roasters,Cafe,Alberta,Starter,1,pos_integrated,Connie Lawrence,2025-07-08,2025-Q3,2025-08-06,29,15-30 days,149.0,1788.0,active,,2027-07-08,renewed,481
+M0186,Bernard Roasters,Cafe,Ontario,Starter,1,manual,Connie Lawrence,2025-07-30,2025-Q3,2025-10-07,69,46+ days,99.0,1188.0,active,,2027-07-30,renewed,459
+M0216,Moran Studio,Salon & Spa,Ontario,Enterprise,18,pos_integrated,Connie Lawrence,2025-09-14,2025-Q3,2025-10-03,19,15-30 days,2391.34,28696.08,active,,2027-09-14,renewed,413
+M0224,Ellis Coffee,Cafe,Ontario,Starter,1,manual,Connie Lawrence,2025-10-03,2025-Q4,2025-12-15,73,46+ days,149.0,1788.0,active,,2027-10-03,renewed,394
+M0269,Davenport Wellness,Salon & Spa,British Columbia,Starter,1,pos_integrated,Daniel Wagner,2025-12-21,2025-Q4,2026-01-04,14,0-14 days,99.0,1188.0,active,,2026-12-21,pending,315
+M0277,Nolan Escape Rooms,Entertainment,Quebec,Starter,1,pos_integrated,Cristian Santos,2026-01-18,2026-Q1,2026-04-17,89,46+ days,99.0,1188.0,active,,2027-01-18,pending,287
+M0309,Johnson Goods,Retail,Atlantic,Enterprise,12,pos_integrated,Cristian Santos,2026-03-20,2026-Q1,2026-03-27,7,0-14 days,1440.0,17280.0,active,,2027-03-20,pending,226
+M0328,Cruz Spa,Salon & Spa,Atlantic,Starter,1,manual,Abigail Shaffer,2026-04-16,2026-Q2,2026-04-26,10,0-14 days,149.0,1788.0,active,,2027-04-16,pending,199
+M0333,Frost Cafe,Cafe,Alberta,Starter,1,pos_integrated,Daniel Wagner,2026-04-23,2026-Q2,2026-05-11,18,15-30 days,199.0,2388.0,active,,2027-04-23,pending,192
+M0337,Lambert Goods,Retail,Ontario,Growth,5,pos_integrated,Gina Moore,2026-05-05,2026-Q2,2026-05-13,8,0-14 days,589.0,7068.0,active,,2027-05-05,pending,180
+M0348,Powell Outfitters,Retail,Quebec,Starter,1,manual,Connie Lawrence,2026-06-06,2026-Q2,2026-07-16,40,31-45 days,149.0,1788.0,active,,2027-06-06,pending,148
+M0375,Chambers Coffee,Cafe,Ontario,Growth,4,pos_integrated,Allison Hill,2026-08-02,2026-Q3,2026-08-23,21,15-30 days,579.0,6948.0,active,,2027-08-02,pending,91
+M0385,Lee Spa,Salon & Spa,Ontario,Starter,1,manual,Allison Hill,2026-08-28,2026-Q3,2026-10-14,47,46+ days,99.0,1188.0,active,,2027-08-28,pending,65
+M0398,Wright Yoga,Fitness,Ontario,Starter,1,manual,Allison Hill,2026-09-21,2026-Q3,,,Not activated,199.0,2388.0,active,,2027-09-21,pending,41
+M0400,Bryant Boutique,Retail,Alberta,Growth,1,pos_integrated,Gina Moore,2026-09-24,2026-Q3,2026-10-07,13,0-14 days,399.0,4788.0,active,,2027-09-24,pending,38
+M0055,Baker Grill,Restaurant,Alberta,Starter,1,manual,Noah Rhodes,2024-06-21,2024-Q2,2024-09-10,81,46+ days,199.0,2388.0,active,,2027-06-21,renewed,863
+M0061,Ross Arcade,Entertainment,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2024-07-17,2024-Q3,2024-07-29,12,0-14 days,149.0,1788.0,active,,2027-07-17,renewed,837
+M0066,Williams Lanes,Entertainment,British Columbia,Growth,1,manual,Daniel Wagner,2024-08-09,2024-Q3,2024-09-22,44,31-45 days,505.59,6067.08,active,,2027-08-09,renewed,814
+M0068,Burton Lanes,Entertainment,Ontario,Starter,1,pos_integrated,Allison Hill,2024-08-12,2024-Q3,2024-08-17,5,0-14 days,0.0,0.0,churned,2026-08-01,,renewed,811
+M0073,Ferrell Cafe,Cafe,British Columbia,Growth,2,pos_integrated,Connie Lawrence,2024-08-18,2024-Q3,2024-08-24,6,0-14 days,0.0,0.0,churned,2025-08-01,,churned,805
+M0097,Farmer Yoga,Fitness,Atlantic,Starter,1,manual,Cristian Santos,2024-11-09,2024-Q4,2024-12-19,40,31-45 days,149.0,1788.0,active,,2026-11-09,renewed,722
+M0101,Smith Goods,Retail,Ontario,Starter,1,pos_integrated,Angie Henderson,2024-11-26,2024-Q4,2024-12-08,12,0-14 days,149.0,1788.0,active,,2026-11-26,renewed,705
+M0110,Miller Kitchen,Restaurant,Ontario,Growth,2,pos_integrated,Daniel Wagner,2025-01-02,2025-Q1,2025-01-20,18,15-30 days,0.0,0.0,churned,2026-01-01,,churned,668
+M0141,Young Eatery,Restaurant,Ontario,Enterprise,16,pos_integrated,Cristian Santos,2025-03-19,2025-Q1,2025-03-27,8,0-14 days,1620.0,19440.0,active,,2027-03-19,renewed,592
+M0185,Gibson Gym,Fitness,Quebec,Enterprise,22,pos_integrated,Cristian Santos,2025-07-27,2025-Q3,2025-08-01,5,0-14 days,1890.0,22680.0,active,,2027-07-27,renewed,462
+M0204,Leonard Kitchen,Restaurant,Prairies,Starter,1,manual,Daniel Wagner,2025-08-29,2025-Q3,2025-10-08,40,31-45 days,199.0,2388.0,active,,2027-08-29,renewed,429
+M0198,Farrell Boutique,Retail,Ontario,Growth,1,manual,Gina Moore,2025-08-18,2025-Q3,2025-10-03,46,46+ days,0.0,0.0,churned,2026-08-01,,churned,440
+M0199,Moore Studio,Salon & Spa,Ontario,Starter,1,manual,Abigail Shaffer,2025-08-22,2025-Q3,2025-10-01,40,31-45 days,149.0,1788.0,active,,2027-08-22,renewed,436
+M0201,Miller Coffee,Cafe,British Columbia,Growth,4,manual,Cristian Santos,2025-08-25,2025-Q3,2025-09-10,16,15-30 days,479.0,5748.0,active,,2027-08-25,renewed,433
+M0191,Phillips Bistro,Restaurant,Atlantic,Starter,1,manual,Daniel Wagner,2025-08-05,2025-Q3,2025-08-27,22,15-30 days,199.0,2388.0,active,,2027-08-05,renewed,453
+M0237,Carr Studio,Salon & Spa,Prairies,Starter,1,pos_integrated,Connie Lawrence,2025-10-29,2025-Q4,2025-11-25,27,15-30 days,0.0,0.0,churned,2026-10-01,,churned,368
+M0240,Smith Cinema,Entertainment,Quebec,Enterprise,36,manual,Allison Hill,2025-11-03,2025-Q4,2026-02-11,100,46+ days,2520.0,30240.0,active,,2026-11-03,pending,363
+M0264,Arnold Boutique,Retail,Ontario,Starter,1,pos_integrated,Angie Henderson,2025-12-14,2025-Q4,2025-12-23,9,0-14 days,149.0,1788.0,active,,2026-12-14,pending,322
+M0267,Mckee Bakehouse,Cafe,Ontario,Starter,1,manual,Allison Hill,2025-12-17,2025-Q4,2026-01-02,16,15-30 days,199.0,2388.0,active,,2026-12-17,pending,319
+M0274,Nolan Goods,Retail,Ontario,Starter,1,manual,Noah Rhodes,2026-01-09,2026-Q1,2026-03-12,62,46+ days,149.0,1788.0,active,,2027-01-09,pending,296
+M0322,Estes Wellness,Salon & Spa,Atlantic,Growth,3,manual,Noah Rhodes,2026-04-09,2026-Q2,2026-04-23,14,0-14 days,519.0,6228.0,active,,2027-04-09,pending,206
+M0353,Orr Bistro,Restaurant,Ontario,Growth,5,pos_integrated,Connie Lawrence,2026-06-19,2026-Q2,2026-07-15,26,15-30 days,639.0,7668.0,active,,2027-06-19,pending,135
+M0356,Kelley Bistro,Restaurant,British Columbia,Starter,1,pos_integrated,Noah Rhodes,2026-06-23,2026-Q2,2026-08-20,58,46+ days,99.0,1188.0,active,,2027-06-23,pending,131
+M0371,Schultz Market,Retail,Ontario,Starter,1,manual,Abigail Shaffer,2026-07-12,2026-Q3,2026-08-19,38,31-45 days,149.0,1788.0,active,,2027-07-12,pending,112
+M0377,Gonzalez Bistro,Restaurant,Ontario,Enterprise,6,pos_integrated,Cristian Santos,2026-08-06,2026-Q3,2026-08-13,7,0-14 days,1170.0,14040.0,active,,2027-08-06,pending,87
+M0384,Soto Goods,Retail,Quebec,Starter,1,pos_integrated,Allison Hill,2026-08-25,2026-Q3,2026-09-18,24,15-30 days,199.0,2388.0,active,,2027-08-25,pending,68
+M0386,Horton Eatery,Restaurant,Ontario,Starter,1,manual,Connie Lawrence,2026-08-28,2026-Q3,2026-09-20,23,15-30 days,149.0,1788.0,active,,2027-08-28,pending,65
+M0388,Sanchez Wellness,Salon & Spa,Ontario,Growth,3,pos_integrated,Daniel Wagner,2026-08-31,2026-Q3,2026-09-12,12,0-14 days,519.0,6228.0,active,,2027-08-31,pending,62
+M0009,Herrera Lanes,Entertainment,Quebec,Growth,1,pos_integrated,Gina Moore,2023-10-21,2023-Q4,2023-11-20,30,15-30 days,529.91,6358.92,active,,2027-10-21,renewed,1107
+M0010,Dudley Grill,Restaurant,Alberta,Starter,1,manual,Noah Rhodes,2023-10-21,2023-Q4,2023-11-22,32,31-45 days,0.0,0.0,churned,2024-10-01,,churned,1107
+M0058,Baker Studio,Salon & Spa,British Columbia,Starter,1,pos_integrated,Cristian Santos,2024-07-08,2024-Q3,2024-07-12,4,0-14 days,168.48,2021.76,active,,2027-07-08,renewed,846
+M0075,Maddox Grill,Restaurant,British Columbia,Growth,4,manual,Connie Lawrence,2024-08-31,2024-Q3,2024-09-16,16,15-30 days,0.0,0.0,churned,2025-08-01,,churned,792
+M0096,Hernandez Eatery,Restaurant,Ontario,Starter,1,manual,Abigail Shaffer,2024-11-07,2024-Q4,2025-02-03,88,46+ days,71.96,863.52,active,,2026-11-07,renewed,724
+M0114,Cannon Cinema,Entertainment,Ontario,Starter,1,pos_integrated,Angie Henderson,2025-01-15,2025-Q1,2025-01-19,4,0-14 days,99.0,1188.0,active,,2027-01-15,renewed,655
+M0125,Collins Wellness,Salon & Spa,British Columbia,Starter,1,manual,Angie Henderson,2025-02-08,2025-Q1,2025-04-05,56,46+ days,0.0,0.0,churned,2026-02-01,,churned,631
+M0145,Walls Yoga,Fitness,Ontario,Starter,1,manual,Abigail Shaffer,2025-03-29,2025-Q1,2025-06-24,87,46+ days,0.0,0.0,churned,2026-03-01,,churned,582
+M0156,Joyce Salon,Salon & Spa,Quebec,Enterprise,22,pos_integrated,Allison Hill,2025-05-07,2025-Q2,2025-05-21,14,0-14 days,1890.0,22680.0,active,,2027-05-07,renewed,543
+M0163,West Arcade,Entertainment,Quebec,Enterprise,28,pos_integrated,Noah Rhodes,2025-05-23,2025-Q2,2025-06-11,19,15-30 days,2160.0,25920.0,active,,2027-05-23,renewed,527
+M0166,Leblanc Eatery,Restaurant,British Columbia,Starter,1,pos_integrated,Angie Henderson,2025-05-27,2025-Q2,2025-06-05,9,0-14 days,0.0,0.0,churned,2026-05-01,,churned,523
+M0179,Morales Fitness,Fitness,Quebec,Enterprise,37,pos_integrated,Daniel Wagner,2025-07-04,2025-Q3,2025-07-29,25,15-30 days,0.0,0.0,churned,2026-07-01,,churned,485
+M0195,Adkins Kitchen,Restaurant,Quebec,Growth,5,manual,Gina Moore,2025-08-13,2025-Q3,2025-08-27,14,0-14 days,874.61,10495.32,active,,2027-08-13,renewed,445
+M0210,Harvey Goods,Retail,Ontario,Starter,1,pos_integrated,Abigail Shaffer,2025-09-07,2025-Q3,2025-09-14,7,0-14 days,0.0,0.0,churned,2026-09-01,,churned,420
+M0219,Powers Roasters,Cafe,British Columbia,Growth,3,pos_integrated,Abigail Shaffer,2025-09-16,2025-Q3,2025-10-18,32,31-45 days,0.0,0.0,churned,2026-09-01,,churned,411
+M0226,Ferrell Grill,Restaurant,Quebec,Starter,1,pos_integrated,Gina Moore,2025-10-05,2025-Q4,2025-10-11,6,0-14 days,199.0,2388.0,active,,2027-10-05,renewed,392
+M0241,Montoya Eatery,Restaurant,British Columbia,Starter,1,pos_integrated,Allison Hill,2025-11-04,2025-Q4,2025-11-10,6,0-14 days,199.0,2388.0,active,,2026-11-04,pending,362
+M0249,Nelson Lanes,Entertainment,Ontario,Enterprise,38,pos_integrated,Allison Hill,2025-11-18,2025-Q4,2025-12-14,26,15-30 days,2610.0,31320.0,active,,2026-11-18,pending,348
+M0257,Davis Spa,Salon & Spa,Quebec,Growth,1,manual,Connie Lawrence,2025-12-02,2025-Q4,2025-12-23,21,15-30 days,299.0,3588.0,active,,2026-12-02,pending,334
+M0292,Doyle Athletics,Fitness,Quebec,Growth,1,pos_integrated,Daniel Wagner,2026-02-22,2026-Q1,2026-03-16,22,15-30 days,399.0,4788.0,active,,2027-02-22,pending,252
+M0300,Rodriguez Arcade,Entertainment,Ontario,Growth,3,manual,Angie Henderson,2026-03-06,2026-Q1,2026-04-13,38,31-45 days,469.0,5628.0,active,,2027-03-06,pending,240
+M0302,Garrison Cafe,Cafe,Alberta,Starter,1,pos_integrated,Noah Rhodes,2026-03-12,2026-Q1,2026-04-11,30,15-30 days,99.0,1188.0,active,,2027-03-12,pending,234
+M0332,Smith Wellness,Salon & Spa,Ontario,Growth,4,manual,Cristian Santos,2026-04-21,2026-Q2,2026-06-28,68,46+ days,579.0,6948.0,active,,2027-04-21,pending,194
+M0346,Parker Goods,Retail,Ontario,Growth,2,pos_integrated,Angie Henderson,2026-05-29,2026-Q2,2026-06-03,5,0-14 days,409.0,4908.0,active,,2027-05-29,pending,156
+M0368,Jackson Boutique,Retail,Alberta,Growth,5,pos_integrated,Daniel Wagner,2026-07-05,2026-Q3,2026-07-28,23,15-30 days,539.0,6468.0,active,,2027-07-05,pending,119
+M0004,Davis Market,Retail,British Columbia,Growth,5,manual,Daniel Wagner,2023-08-18,2023-Q3,2023-09-04,17,15-30 days,539.0,6468.0,active,,2027-08-18,renewed,1171
+M0023,Garcia Escape Rooms,Entertainment,Atlantic,Starter,1,manual,Daniel Wagner,2023-12-14,2023-Q4,2024-01-25,42,31-45 days,0.0,0.0,churned,2025-12-01,,renewed,1053
+M0082,Davidson Kitchen,Restaurant,Prairies,Growth,4,pos_integrated,Gina Moore,2024-09-25,2024-Q3,2024-10-15,20,15-30 days,688.48,8261.76,active,,2027-09-25,renewed,767
+M0087,Liu Goods,Retail,Prairies,Starter,1,manual,Noah Rhodes,2024-09-30,2024-Q3,2024-11-14,45,31-45 days,0.0,0.0,churned,2025-09-01,,churned,762
+M0088,Baker Boutique,Retail,Atlantic,Starter,1,manual,Abigail Shaffer,2024-10-03,2024-Q4,2024-10-28,25,15-30 days,199.0,2388.0,active,,2027-10-03,renewed,759
+M0093,Evans Eatery,Restaurant,Alberta,Growth,4,manual,Allison Hill,2024-10-25,2024-Q4,2024-11-16,22,15-30 days,0.0,0.0,churned,2025-10-01,,churned,737
+M0111,Tucker Yoga,Fitness,Ontario,Growth,2,manual,Daniel Wagner,2025-01-05,2025-Q1,2025-01-23,18,15-30 days,359.0,4308.0,active,,2027-01-05,renewed,665
+M0117,Pierce Wellness,Salon & Spa,Ontario,Growth,4,pos_integrated,Allison Hill,2025-01-17,2025-Q1,2025-01-29,12,0-14 days,529.0,6348.0,active,,2027-01-17,renewed,653
+M0130,Martinez Goods,Retail,Ontario,Starter,1,pos_integrated,Daniel Wagner,2025-02-23,2025-Q1,2025-03-01,6,0-14 days,149.0,1788.0,active,,2027-02-23,renewed,616
+M0132,Morgan Escape Rooms,Entertainment,Atlantic,Growth,1,manual,Connie Lawrence,2025-02-27,2025-Q1,2025-04-24,56,46+ days,399.0,4788.0,active,,2027-02-27,renewed,612
+M0139,Whitehead Athletics,Fitness,Ontario,Enterprise,26,pos_integrated,Angie Henderson,2025-03-14,2025-Q1,2025-03-27,13,0-14 days,2070.0,24840.0,active,,2027-03-14,renewed,597
+M0148,Mueller Goods,Retail,Ontario,Starter,1,manual,Allison Hill,2025-04-04,2025-Q2,2025-04-17,13,0-14 days,149.0,1788.0,active,,2027-04-04,renewed,576
+M0190,Moore Yoga,Fitness,Atlantic,Growth,1,manual,Connie Lawrence,2025-08-04,2025-Q3,2025-11-22,110,46+ days,349.0,4188.0,active,,2027-08-04,renewed,454
+M0196,Silva Eatery,Restaurant,British Columbia,Growth,1,pos_integrated,Abigail Shaffer,2025-08-14,2025-Q3,2025-08-25,11,0-14 days,349.0,4188.0,active,,2027-08-14,renewed,444
+M0203,Larson Grill,Restaurant,Prairies,Starter,1,pos_integrated,Noah Rhodes,2025-08-26,2025-Q3,2025-09-03,8,0-14 days,149.0,1788.0,active,,2027-08-26,renewed,432
+M0232,Suarez Market,Retail,Atlantic,Starter,1,pos_integrated,Noah Rhodes,2025-10-24,2025-Q4,2025-11-05,12,0-14 days,0.0,0.0,churned,2026-10-01,,churned,373
+M0247,Rodriguez Goods,Retail,British Columbia,Growth,5,manual,Angie Henderson,2025-11-13,2025-Q4,2025-12-04,21,15-30 days,539.0,6468.0,active,,2026-11-13,pending,353
+M0270,Aguilar Yoga,Fitness,Atlantic,Growth,2,pos_integrated,Noah Rhodes,2025-12-29,2025-Q4,2026-01-23,25,15-30 days,459.0,5508.0,active,,2026-12-29,pending,307
+M0271,Hernandez Bistro,Restaurant,Prairies,Starter,1,pos_integrated,Abigail Shaffer,2025-12-31,2025-Q4,2026-01-06,6,0-14 days,99.0,1188.0,active,,2026-12-31,pending,305
+M0291,Johnson Studio,Salon & Spa,British Columbia,Growth,4,pos_integrated,Angie Henderson,2026-02-22,2026-Q1,2026-03-05,11,0-14 days,479.0,5748.0,active,,2027-02-22,pending,252
+M0296,Shields Eatery,Restaurant,Quebec,Starter,1,manual,Allison Hill,2026-03-03,2026-Q1,2026-03-29,26,15-30 days,149.0,1788.0,active,,2027-03-03,pending,243
+M0325,Edwards Salon,Salon & Spa,Ontario,Starter,1,pos_integrated,Gina Moore,2026-04-12,2026-Q2,2026-04-25,13,0-14 days,149.0,1788.0,active,,2027-04-12,pending,203
+M0354,Gilbert Salon,Salon & Spa,Ontario,Starter,1,pos_integrated,Angie Henderson,2026-06-19,2026-Q2,2026-06-24,5,0-14 days,149.0,1788.0,active,,2027-06-19,pending,135
+M0041,Cameron Roasters,Cafe,Prairies,Starter,1,manual,Connie Lawrence,2024-03-09,2024-Q1,2024-04-01,23,15-30 days,0.0,0.0,churned,2025-03-01,,churned,967
+M0052,Foster Cinema,Entertainment,Ontario,Starter,1,manual,Daniel Wagner,2024-06-16,2024-Q2,2024-07-22,36,31-45 days,0.0,0.0,churned,2026-06-01,,renewed,868
+M0080,Herrera Market,Retail,Ontario,Growth,5,manual,Connie Lawrence,2024-09-16,2024-Q3,2024-09-26,10,0-14 days,589.0,7068.0,active,,2027-09-16,renewed,776
+M0120,Henderson Kitchen,Restaurant,Quebec,Starter,1,manual,Abigail Shaffer,2025-01-25,2025-Q1,2025-03-06,40,31-45 days,199.0,2388.0,active,,2027-01-25,renewed,645
+M0172,Huff Cafe,Cafe,Quebec,Starter,1,pos_integrated,Allison Hill,2025-06-17,2025-Q2,2025-06-30,13,0-14 days,149.0,1788.0,active,,2027-06-17,renewed,502
+M0206,Wilson Athletics,Fitness,British Columbia,Growth,1,pos_integrated,Connie Lawrence,2025-08-30,2025-Q3,2025-09-18,19,15-30 days,299.0,3588.0,active,,2027-08-30,renewed,428
+M0209,Wheeler Athletics,Fitness,Alberta,Starter,1,manual,Daniel Wagner,2025-09-07,2025-Q3,2025-09-29,22,15-30 days,97.72,1172.64,active,,2027-09-07,renewed,420
+M0211,Barnes Boutique,Retail,Ontario,Enterprise,19,pos_integrated,Allison Hill,2025-09-08,2025-Q3,2025-10-14,36,31-45 days,1760.0,21120.0,active,,2027-09-08,renewed,419
+M0217,Allen Market,Retail,British Columbia,Growth,1,pos_integrated,Allison Hill,2025-09-14,2025-Q3,2025-10-14,30,15-30 days,349.0,4188.0,active,,2027-09-14,renewed,413
+M0220,Evans Bakehouse,Cafe,Alberta,Starter,1,pos_integrated,Noah Rhodes,2025-09-22,2025-Q3,2025-10-04,12,0-14 days,149.0,1788.0,active,,2027-09-22,renewed,405
+M0238,Archer Arcade,Entertainment,Ontario,Starter,1,manual,Noah Rhodes,2025-10-30,2025-Q4,2025-11-30,31,31-45 days,99.0,1188.0,active,,2027-10-30,renewed,367
+M0246,Wilson Kitchen,Restaurant,Ontario,Growth,5,pos_integrated,Angie Henderson,2025-11-12,2025-Q4,2025-11-27,15,15-30 days,539.0,6468.0,active,,2026-11-12,pending,354
+M0252,Harris Bistro,Restaurant,Ontario,Starter,1,manual,Angie Henderson,2025-11-19,2025-Q4,2026-01-21,63,46+ days,199.0,2388.0,active,,2026-11-19,pending,347
+M0286,Spears Wellness,Salon & Spa,Ontario,Starter,1,manual,Noah Rhodes,2026-02-14,2026-Q1,2026-03-11,25,15-30 days,199.0,2388.0,active,,2027-02-14,pending,260
+M0301,Brennan Fitness,Fitness,Ontario,Enterprise,40,pos_integrated,Abigail Shaffer,2026-03-10,2026-Q1,2026-03-29,19,15-30 days,2700.0,32400.0,active,,2027-03-10,pending,236
+M0313,Ramirez Cafe,Cafe,British Columbia,Enterprise,10,pos_integrated,Gina Moore,2026-03-27,2026-Q1,2026-03-30,3,0-14 days,1350.0,16200.0,active,,2027-03-27,pending,219
+M0339,Jones Kitchen,Restaurant,Ontario,Growth,3,manual,Noah Rhodes,2026-05-10,2026-Q2,2026-05-31,21,15-30 days,419.0,5028.0,active,,2027-05-10,pending,175
+M0347,Ortiz Grill,Restaurant,Quebec,Growth,5,manual,Abigail Shaffer,2026-06-02,2026-Q2,2026-07-06,34,31-45 days,539.0,6468.0,active,,2027-06-02,pending,152
+M0352,Byrd Spa,Salon & Spa,Ontario,Starter,1,pos_integrated,Connie Lawrence,2026-06-16,2026-Q2,2026-07-01,15,15-30 days,199.0,2388.0,active,,2027-06-16,pending,138
+M0357,Smith Coffee,Cafe,Ontario,Enterprise,19,pos_integrated,Daniel Wagner,2026-06-23,2026-Q2,2026-06-28,5,0-14 days,1760.0,21120.0,active,,2027-06-23,pending,131
+M0380,Alvarez Studio,Salon & Spa,Prairies,Enterprise,11,pos_integrated,Gina Moore,2026-08-13,2026-Q3,2026-08-20,7,0-14 days,1400.0,16800.0,active,,2027-08-13,pending,80
+M0396,Holmes Spa,Salon & Spa,Ontario,Enterprise,16,pos_integrated,Abigail Shaffer,2026-09-18,2026-Q3,2026-09-30,12,0-14 days,1620.0,19440.0,active,,2027-09-18,pending,44
+M0016,Ray Eatery,Restaurant,Ontario,Growth,1,pos_integrated,Cristian Santos,2023-12-01,2023-Q4,2023-12-14,13,0-14 days,349.0,4188.0,active,,2026-12-01,renewed,1066
+M0046,Adams Kitchen,Restaurant,Ontario,Enterprise,32,pos_integrated,Noah Rhodes,2024-06-03,2024-Q2,2024-06-10,7,0-14 days,3261.97,39143.64,active,,2027-06-03,renewed,881
+M0071,Brown Eatery,Restaurant,Alberta,Starter,1,pos_integrated,Connie Lawrence,2024-08-16,2024-Q3,2024-09-01,16,15-30 days,253.48,3041.76,active,,2027-08-16,renewed,807
+M0081,Adams Goods,Retail,Atlantic,Enterprise,14,manual,Abigail Shaffer,2024-09-20,2024-Q3,2024-11-11,52,46+ days,1530.0,18360.0,active,,2027-09-20,renewed,772
+M0116,Alvarez Eatery,Restaurant,Ontario,Growth,1,manual,Allison Hill,2025-01-17,2025-Q1,2025-02-21,35,31-45 days,349.0,4188.0,active,,2027-01-17,renewed,653
+M0158,Powell Boutique,Retail,British Columbia,Growth,4,pos_integrated,Angie Henderson,2025-05-09,2025-Q2,2025-05-18,9,0-14 days,579.0,6948.0,active,,2027-05-09,renewed,541
+M0205,Young Coffee,Cafe,Ontario,Growth,4,manual,Daniel Wagner,2025-08-29,2025-Q3,2025-09-11,13,0-14 days,479.0,5748.0,active,,2027-08-29,renewed,429
+M0223,Jones Eatery,Restaurant,Ontario,Enterprise,10,manual,Gina Moore,2025-10-02,2025-Q4,2025-10-19,17,15-30 days,1350.0,16200.0,active,,2027-10-02,renewed,395
+M0235,Bass Eatery,Restaurant,Ontario,Growth,1,pos_integrated,Noah Rhodes,2025-10-27,2025-Q4,2025-11-04,8,0-14 days,399.0,4788.0,active,,2027-10-27,renewed,370
+M0242,Evans Coffee,Cafe,British Columbia,Growth,4,manual,Cristian Santos,2025-11-04,2025-Q4,2025-12-15,41,31-45 days,529.0,6348.0,active,,2026-11-04,pending,362
+M0244,Mcmillan Cafe,Cafe,British Columbia,Starter,1,pos_integrated,Noah Rhodes,2025-11-08,2025-Q4,2025-11-14,6,0-14 days,99.0,1188.0,active,,2026-11-08,pending,358
+M0258,Hill Cafe,Cafe,Ontario,Starter,1,pos_integrated,Gina Moore,2025-12-05,2025-Q4,2025-12-12,7,0-14 days,99.0,1188.0,active,,2026-12-05,pending,331
+M0272,Anderson Goods,Retail,British Columbia,Starter,1,manual,Cristian Santos,2026-01-01,2026-Q1,2026-02-19,49,46+ days,99.0,1188.0,active,,2027-01-01,pending,304
+M0280,Garcia Athletics,Fitness,Ontario,Growth,1,manual,Gina Moore,2026-01-25,2026-Q1,2026-02-18,24,15-30 days,349.0,4188.0,active,,2027-01-25,pending,280
+M0282,Henson Gym,Fitness,Quebec,Starter,1,manual,Connie Lawrence,2026-02-03,2026-Q1,2026-04-07,63,46+ days,149.0,1788.0,active,,2027-02-03,pending,271
+M0284,Oliver Lanes,Entertainment,Ontario,Starter,1,manual,Cristian Santos,2026-02-06,2026-Q1,2026-02-25,19,15-30 days,199.0,2388.0,active,,2027-02-06,pending,268
+M0319,Wilson Grill,Restaurant,Alberta,Starter,1,manual,Abigail Shaffer,2026-04-05,2026-Q2,2026-04-30,25,15-30 days,99.0,1188.0,active,,2027-04-05,pending,210
+M0320,Waller Escape Rooms,Entertainment,Quebec,Growth,5,manual,Gina Moore,2026-04-05,2026-Q2,2026-06-01,57,46+ days,639.0,7668.0,active,,2027-04-05,pending,210
+M0323,Hamilton Eatery,Restaurant,Ontario,Growth,5,pos_integrated,Cristian Santos,2026-04-11,2026-Q2,2026-04-30,19,15-30 days,639.0,7668.0,active,,2027-04-11,pending,204
+M0326,Obrien Lanes,Entertainment,Quebec,Starter,1,pos_integrated,Noah Rhodes,2026-04-15,2026-Q2,2026-05-02,17,15-30 days,149.0,1788.0,active,,2027-04-15,pending,200
+M0330,Scott Coffee,Cafe,Alberta,Starter,1,manual,Connie Lawrence,2026-04-17,2026-Q2,2026-05-21,34,31-45 days,199.0,2388.0,active,,2027-04-17,pending,198
+M0334,Ryan Boutique,Retail,Atlantic,Starter,1,manual,Angie Henderson,2026-04-29,2026-Q2,2026-05-23,24,15-30 days,149.0,1788.0,active,,2027-04-29,pending,186
+M0362,Marshall Athletics,Fitness,Ontario,Starter,1,pos_integrated,Connie Lawrence,2026-06-26,2026-Q2,2026-07-03,7,0-14 days,149.0,1788.0,active,,2027-06-26,pending,128
+M0005,Abbott Bistro,Restaurant,Ontario,Starter,1,pos_integrated,Connie Lawrence,2023-08-29,2023-Q3,2023-09-25,27,15-30 days,0.0,0.0,churned,2024-08-01,,churned,1160
+M0021,Miller Outfitters,Retail,Ontario,Starter,1,pos_integrated,Cristian Santos,2023-12-10,2023-Q4,2023-12-13,3,0-14 days,0.0,0.0,churned,2024-12-01,,churned,1057
+M0031,Wong Market,Retail,Ontario,Starter,1,manual,Connie Lawrence,2024-02-03,2024-Q1,2024-04-21,78,46+ days,0.0,0.0,churned,2025-02-01,,churned,1002
+M0045,Stewart Boutique,Retail,Ontario,Enterprise,14,pos_integrated,Noah Rhodes,2024-05-13,2024-Q2,2024-05-20,7,0-14 days,0.0,0.0,churned,2026-05-01,,renewed,902
+M0048,Hahn Cinema,Entertainment,Alberta,Starter,1,pos_integrated,Cristian Santos,2024-06-05,2024-Q2,2024-06-17,12,0-14 days,129.8,1557.6,active,,2027-06-05,renewed,879
+M0078,Le Eatery,Restaurant,Ontario,Starter,1,manual,Allison Hill,2024-09-08,2024-Q3,2024-10-08,30,15-30 days,91.13,1093.56,active,,2027-09-08,renewed,784
+M0085,Chavez Kitchen,Restaurant,Ontario,Growth,5,pos_integrated,Connie Lawrence,2024-09-27,2024-Q3,2024-10-15,18,15-30 days,589.0,7068.0,active,,2027-09-27,renewed,765
+M0103,Hickman Boutique,Retail,Alberta,Growth,1,pos_integrated,Abigail Shaffer,2024-12-07,2024-Q4,2024-12-14,7,0-14 days,299.0,3588.0,active,,2026-12-07,renewed,694
+M0136,Jones Fitness,Fitness,British Columbia,Growth,1,pos_integrated,Noah Rhodes,2025-03-11,2025-Q1,2025-04-06,26,15-30 days,391.32,4695.84,active,,2027-03-11,renewed,600
+M0161,Wright Coffee,Cafe,Alberta,Enterprise,11,pos_integrated,Angie Henderson,2025-05-19,2025-Q2,2025-06-27,39,31-45 days,1789.99,21479.88,active,,2027-05-19,renewed,531
+M0171,Kidd Bistro,Restaurant,Quebec,Starter,1,manual,Connie Lawrence,2025-06-05,2025-Q2,2025-08-13,69,46+ days,0.0,0.0,churned,2026-06-01,,churned,514
+M0192,Novak Market,Retail,Alberta,Growth,1,pos_integrated,Abigail Shaffer,2025-08-06,2025-Q3,2025-08-13,7,0-14 days,399.0,4788.0,active,,2027-08-06,renewed,452
+M0213,Mills Outfitters,Retail,Ontario,Starter,1,manual,Gina Moore,2025-09-13,2025-Q3,2025-09-26,13,0-14 days,99.0,1188.0,active,,2027-09-13,renewed,414
+M0218,Foster Lanes,Entertainment,British Columbia,Starter,1,manual,Daniel Wagner,2025-09-15,2025-Q3,2025-10-06,21,15-30 days,199.0,2388.0,active,,2027-09-15,renewed,412
+M0221,Stewart Kitchen,Restaurant,Prairies,Starter,1,pos_integrated,Gina Moore,2025-09-29,2025-Q3,2025-10-18,19,15-30 days,0.0,0.0,churned,2026-09-01,,churned,398
+M0228,Lewis Kitchen,Restaurant,Alberta,Enterprise,28,pos_integrated,Noah Rhodes,2025-10-12,2025-Q4,2025-11-04,23,15-30 days,0.0,0.0,churned,2026-10-01,,churned,385
+M0263,Figueroa Grill,Restaurant,Alberta,Enterprise,16,pos_integrated,Noah Rhodes,2025-12-12,2025-Q4,2026-01-04,23,15-30 days,1620.0,19440.0,active,,2026-12-12,pending,324
+M0283,Russell Grill,Restaurant,Quebec,Growth,4,manual,Cristian Santos,2026-02-05,2026-Q1,2026-03-26,49,46+ days,479.0,5748.0,active,,2027-02-05,pending,269
+M0285,Moore Bistro,Restaurant,British Columbia,Starter,1,pos_integrated,Angie Henderson,2026-02-12,2026-Q1,2026-02-17,5,0-14 days,149.0,1788.0,active,,2027-02-12,pending,262
+M0297,Cochran Salon,Salon & Spa,Prairies,Growth,1,pos_integrated,Connie Lawrence,2026-03-03,2026-Q1,2026-03-16,13,0-14 days,349.0,4188.0,active,,2027-03-03,pending,243
+M0299,Cobb Yoga,Fitness,Alberta,Enterprise,28,pos_integrated,Gina Moore,2026-03-05,2026-Q1,2026-03-14,9,0-14 days,2160.0,25920.0,active,,2027-03-05,pending,241
+M0312,Rasmussen Fitness,Fitness,Ontario,Starter,1,pos_integrated,Cristian Santos,2026-03-23,2026-Q1,2026-04-12,20,15-30 days,199.0,2388.0,active,,2027-03-23,pending,223
+M0395,Rubio Outfitters,Retail,Quebec,Growth,3,pos_integrated,Connie Lawrence,2026-09-14,2026-Q3,2026-09-17,3,0-14 days,469.0,5628.0,active,,2027-09-14,pending,48
+M0018,Williams Eatery,Restaurant,Ontario,Growth,5,pos_integrated,Noah Rhodes,2023-12-03,2023-Q4,2023-12-10,7,0-14 days,0.0,0.0,churned,2024-12-01,,churned,1064
+M0042,Parsons Escape Rooms,Entertainment,Ontario,Growth,3,manual,Allison Hill,2024-04-13,2024-Q2,2024-05-11,28,15-30 days,519.0,6228.0,active,,2027-04-13,renewed,932
+M0043,Perez Outfitters,Retail,Ontario,Starter,1,manual,Connie Lawrence,2024-04-17,2024-Q2,2024-06-27,71,46+ days,149.0,1788.0,active,,2027-04-17,renewed,928
+M0094,Fowler Goods,Retail,British Columbia,Growth,3,pos_integrated,Allison Hill,2024-10-26,2024-Q4,2024-11-04,9,0-14 days,469.0,5628.0,active,,2027-10-26,renewed,736
+M0105,Decker Bistro,Restaurant,Ontario,Starter,1,manual,Gina Moore,2024-12-20,2024-Q4,2025-02-02,44,31-45 days,0.0,0.0,churned,2025-12-01,,churned,681
+M0115,Anderson Kitchen,Restaurant,Ontario,Starter,1,pos_integrated,Cristian Santos,2025-01-17,2025-Q1,2025-01-19,2,0-14 days,0.0,0.0,churned,2026-01-01,,churned,653
+M0124,Harris Studio,Salon & Spa,Ontario,Starter,1,manual,Cristian Santos,2025-02-08,2025-Q1,2025-04-18,69,46+ days,149.0,1788.0,active,,2027-02-08,renewed,631
+M0129,Holmes Wellness,Salon & Spa,Ontario,Starter,1,manual,Gina Moore,2025-02-19,2025-Q1,2025-03-29,38,31-45 days,0.0,0.0,churned,2026-02-01,,churned,620
+M0138,Perez Spa,Salon & Spa,Quebec,Starter,1,pos_integrated,Angie Henderson,2025-03-12,2025-Q1,2025-03-17,5,0-14 days,99.0,1188.0,active,,2027-03-12,renewed,599
+M0151,Jordan Goods,Retail,Ontario,Growth,3,manual,Cristian Santos,2025-04-16,2025-Q2,2025-05-03,17,15-30 days,519.0,6228.0,active,,2027-04-16,renewed,564
+M0173,Novak Wellness,Salon & Spa,Prairies,Growth,2,pos_integrated,Allison Hill,2025-06-20,2025-Q2,2025-06-30,10,0-14 days,409.0,4908.0,active,,2027-06-20,renewed,499
+M0183,Baker Escape Rooms,Entertainment,Quebec,Starter,1,manual,Gina Moore,2025-07-13,2025-Q3,2025-07-26,13,0-14 days,199.0,2388.0,active,,2027-07-13,renewed,476
+M0225,Murillo Arcade,Entertainment,British Columbia,Growth,3,manual,Gina Moore,2025-10-03,2025-Q4,2025-10-30,27,15-30 days,519.0,6228.0,active,,2027-10-03,renewed,394
+M0253,Walters Grill,Restaurant,Ontario,Growth,1,pos_integrated,Cristian Santos,2025-11-22,2025-Q4,2025-12-05,13,0-14 days,349.0,4188.0,active,,2026-11-22,pending,344
+M0279,Wright Eatery,Restaurant,British Columbia,Growth,5,pos_integrated,Abigail Shaffer,2026-01-20,2026-Q1,2026-01-24,4,0-14 days,639.0,7668.0,active,,2027-01-20,pending,285
+M0306,Torres Grill,Restaurant,Ontario,Enterprise,23,pos_integrated,Noah Rhodes,2026-03-16,2026-Q1,2026-03-25,9,0-14 days,1940.0,23280.0,active,,2027-03-16,pending,230
+M0308,Perez Coffee,Cafe,British Columbia,Enterprise,10,pos_integrated,Abigail Shaffer,2026-03-18,2026-Q1,2026-03-27,9,0-14 days,1350.0,16200.0,active,,2027-03-18,pending,228
+M0317,Herrera Escape Rooms,Entertainment,Alberta,Growth,2,pos_integrated,Cristian Santos,2026-04-02,2026-Q2,2026-04-06,4,0-14 days,409.0,4908.0,active,,2027-04-02,pending,213
+M0360,Carpenter Yoga,Fitness,Quebec,Enterprise,37,pos_integrated,Gina Moore,2026-06-25,2026-Q2,2026-07-08,13,0-14 days,2560.0,30720.0,active,,2027-06-25,pending,129
+M0019,Perez Arcade,Entertainment,Ontario,Enterprise,24,pos_integrated,Gina Moore,2023-12-05,2023-Q4,2023-12-12,7,0-14 days,2942.66,35311.92,active,,2026-12-05,renewed,1062
+M0040,Cohen Bakehouse,Cafe,Quebec,Starter,1,pos_integrated,Connie Lawrence,2024-03-05,2024-Q1,2024-03-18,13,0-14 days,0.0,0.0,churned,2025-03-01,,churned,971
+M0083,Rodriguez Gym,Fitness,British Columbia,Starter,1,manual,Daniel Wagner,2024-09-26,2024-Q3,2024-11-20,55,46+ days,0.0,0.0,churned,2025-09-01,,churned,766
+M0109,Arroyo Arcade,Entertainment,British Columbia,Starter,1,pos_integrated,Noah Rhodes,2025-01-01,2025-Q1,2025-01-10,9,0-14 days,149.0,1788.0,active,,2027-01-01,renewed,669
+M0122,Ryan Roasters,Cafe,Ontario,Growth,5,manual,Abigail Shaffer,2025-01-29,2025-Q1,2025-02-27,29,15-30 days,594.64,7135.68,active,,2027-01-29,renewed,641
+M0135,Robinson Gym,Fitness,Ontario,Growth,2,pos_integrated,Connie Lawrence,2025-03-11,2025-Q1,2025-03-16,5,0-14 days,504.2,6050.4,active,,2027-03-11,renewed,600
+M0152,Henderson Roasters,Cafe,Quebec,Enterprise,24,manual,Angie Henderson,2025-04-16,2025-Q2,2025-05-16,30,15-30 days,1980.0,23760.0,active,,2027-04-16,renewed,564
+M0157,Garcia Roasters,Cafe,Alberta,Growth,1,manual,Abigail Shaffer,2025-05-07,2025-Q2,2025-07-17,71,46+ days,399.0,4788.0,active,,2027-05-07,renewed,543
+M0184,Bowers Boutique,Retail,Ontario,Starter,1,manual,Noah Rhodes,2025-07-20,2025-Q3,2025-08-24,35,31-45 days,0.0,0.0,churned,2026-07-01,,churned,469
+M0189,Higgins Yoga,Fitness,Quebec,Starter,1,pos_integrated,Cristian Santos,2025-08-04,2025-Q3,2025-08-22,18,15-30 days,99.0,1188.0,active,,2027-08-04,renewed,454
+M0193,Riley Bistro,Restaurant,Ontario,Starter,1,manual,Cristian Santos,2025-08-08,2025-Q3,2025-09-14,37,31-45 days,0.0,0.0,churned,2026-08-01,,churned,450
+M0208,Sanchez Bistro,Restaurant,Quebec,Growth,2,pos_integrated,Angie Henderson,2025-09-06,2025-Q3,2025-09-18,12,0-14 days,459.0,5508.0,active,,2027-09-06,renewed,421
+M0239,Valdez Gym,Fitness,Prairies,Growth,4,pos_integrated,Daniel Wagner,2025-10-30,2025-Q4,2025-11-06,7,0-14 days,0.0,0.0,churned,2026-10-01,,churned,367
+M0276,Valencia Yoga,Fitness,Ontario,Starter,1,manual,Daniel Wagner,2026-01-15,2026-Q1,2026-03-06,50,46+ days,149.0,1788.0,active,,2027-01-15,pending,290
+M0278,Clark Wellness,Salon & Spa,British Columbia,Growth,2,pos_integrated,Noah Rhodes,2026-01-19,2026-Q1,2026-01-29,10,0-14 days,459.0,5508.0,active,,2027-01-19,pending,286
+M0289,Cochran Roasters,Cafe,Alberta,Starter,1,manual,Daniel Wagner,2026-02-20,2026-Q1,2026-04-17,56,46+ days,199.0,2388.0,active,,2027-02-20,pending,254
+M0305,Stevens Escape Rooms,Entertainment,Ontario,Enterprise,31,manual,Allison Hill,2026-03-15,2026-Q1,2026-04-15,31,31-45 days,2300.0,27600.0,active,,2027-03-15,pending,231
+M0351,Bentley Outfitters,Retail,Ontario,Enterprise,7,manual,Angie Henderson,2026-06-07,2026-Q2,2026-09-27,112,46+ days,1220.0,14640.0,active,,2027-06-07,pending,147
+M0363,Ramos Bistro,Restaurant,Quebec,Starter,1,manual,Cristian Santos,2026-06-27,2026-Q2,2026-07-20,23,15-30 days,99.0,1188.0,active,,2027-06-27,pending,127
+M0367,Flynn Kitchen,Restaurant,Quebec,Starter,1,pos_integrated,Gina Moore,2026-07-04,2026-Q3,2026-07-30,26,15-30 days,99.0,1188.0,active,,2027-07-04,pending,120
+M0024,Ramirez Boutique,Retail,Ontario,Starter,1,pos_integrated,Allison Hill,2023-12-20,2023-Q4,2023-12-23,3,0-14 days,199.0,2388.0,active,,2026-12-20,renewed,1047
+M0034,Daniel Wellness,Salon & Spa,Quebec,Growth,2,pos_integrated,Allison Hill,2024-02-17,2024-Q1,2024-03-04,16,15-30 days,0.0,0.0,churned,2025-02-01,,churned,988
+M0059,Richards Cafe,Cafe,Ontario,Growth,5,pos_integrated,Cristian Santos,2024-07-10,2024-Q3,2024-07-27,17,15-30 days,723.29,8679.48,active,,2027-07-10,renewed,844
+M0065,Davis Athletics,Fitness,Ontario,Starter,1,manual,Noah Rhodes,2024-08-04,2024-Q3,2024-09-01,28,15-30 days,0.0,0.0,churned,2025-08-01,,churned,819
+M0070,Henderson Goods,Retail,Ontario,Growth,5,pos_integrated,Daniel Wagner,2024-08-15,2024-Q3,2024-09-05,21,15-30 days,812.99,9755.88,active,,2027-08-15,renewed,808
+M0076,Valencia Goods,Retail,Quebec,Growth,5,manual,Cristian Santos,2024-09-04,2024-Q3,2024-11-07,64,46+ days,0.0,0.0,churned,2025-09-01,,churned,788
+M0137,Welch Bakehouse,Cafe,Atlantic,Starter,1,manual,Connie Lawrence,2025-03-11,2025-Q1,2025-04-03,23,15-30 days,99.0,1188.0,active,,2027-03-11,renewed,600
+M0182,Galloway Outfitters,Retail,British Columbia,Enterprise,14,pos_integrated,Noah Rhodes,2025-07-11,2025-Q3,2025-08-10,30,15-30 days,1965.39,23584.68,active,,2027-07-11,renewed,478
+M0188,Peters Eatery,Restaurant,Prairies,Growth,4,pos_integrated,Noah Rhodes,2025-08-03,2025-Q3,2025-08-15,12,0-14 days,479.0,5748.0,active,,2027-08-03,renewed,455
+M0200,Yu Goods,Retail,Atlantic,Starter,1,pos_integrated,Cristian Santos,2025-08-22,2025-Q3,2025-09-04,13,0-14 days,99.0,1188.0,active,,2027-08-22,renewed,436
+M0262,Green Eatery,Restaurant,Atlantic,Starter,1,pos_integrated,Abigail Shaffer,2025-12-10,2025-Q4,2025-12-14,4,0-14 days,199.0,2388.0,active,,2026-12-10,pending,326
+M0290,Keith Arcade,Entertainment,Quebec,Enterprise,15,pos_integrated,Cristian Santos,2026-02-22,2026-Q1,2026-03-17,23,15-30 days,1580.0,18960.0,active,,2027-02-22,pending,252
+M0307,Pope Studio,Salon & Spa,Ontario,Starter,1,manual,Angie Henderson,2026-03-17,2026-Q1,2026-06-29,104,46+ days,149.0,1788.0,active,,2027-03-17,pending,229
+M0316,Zavala Eatery,Restaurant,Ontario,Growth,1,pos_integrated,Allison Hill,2026-04-02,2026-Q2,2026-04-05,3,0-14 days,299.0,3588.0,active,,2027-04-02,pending,213
+M0335,Ball Goods,Retail,Quebec,Starter,1,pos_integrated,Connie Lawrence,2026-05-04,2026-Q2,2026-05-08,4,0-14 days,149.0,1788.0,active,,2027-05-04,pending,181
+M0338,Diaz Coffee,Cafe,Ontario,Growth,2,manual,Allison Hill,2026-05-10,2026-Q2,2026-07-18,69,46+ days,359.0,4308.0,active,,2027-05-10,pending,175
+M0343,Charles Salon,Salon & Spa,Ontario,Growth,4,manual,Daniel Wagner,2026-05-20,2026-Q2,2026-05-26,6,0-14 days,529.0,6348.0,active,,2027-05-20,pending,165
+M0378,Johnson Coffee,Cafe,Quebec,Growth,5,pos_integrated,Gina Moore,2026-08-09,2026-Q3,2026-08-19,10,0-14 days,539.0,6468.0,active,,2027-08-09,pending,84
+M0387,Snyder Eatery,Restaurant,Prairies,Growth,5,pos_integrated,Daniel Wagner,2026-08-31,2026-Q3,2026-09-14,14,0-14 days,589.0,7068.0,active,,2027-08-31,pending,62
+M0389,Douglas Bistro,Restaurant,Quebec,Starter,1,manual,Noah Rhodes,2026-09-03,2026-Q3,2026-09-25,22,15-30 days,199.0,2388.0,active,,2027-09-03,pending,59
+M0003,Davis Salon,Salon & Spa,Atlantic,Growth,4,manual,Angie Henderson,2023-08-15,2023-Q3,2023-09-05,21,15-30 days,810.73,9728.76,active,,2027-08-15,renewed,1174
+M0011,Gray Market,Retail,Quebec,Starter,1,manual,Angie Henderson,2023-10-21,2023-Q4,2023-11-06,16,15-30 days,0.0,0.0,churned,2024-10-01,,churned,1107
+M0033,Jackson Athletics,Fitness,British Columbia,Growth,1,pos_integrated,Angie Henderson,2024-02-07,2024-Q1,2024-02-18,11,0-14 days,399.0,4788.0,active,,2027-02-07,renewed,998
+M0037,Mayo Yoga,Fitness,Ontario,Growth,3,pos_integrated,Daniel Wagner,2024-02-25,2024-Q1,2024-03-17,21,15-30 days,419.0,5028.0,active,,2027-02-25,renewed,980
+M0060,Hurst Yoga,Fitness,British Columbia,Enterprise,5,manual,Connie Lawrence,2024-07-12,2024-Q3,2025-01-07,179,46+ days,1277.71,15332.52,active,,2027-07-12,renewed,842
+M0086,Mckay Grill,Restaurant,British Columbia,Starter,1,pos_integrated,Noah Rhodes,2024-09-27,2024-Q3,2024-10-20,23,15-30 days,199.0,2388.0,active,,2027-09-27,renewed,765
+M0100,Moreno Goods,Retail,Ontario,Starter,1,pos_integrated,Angie Henderson,2024-11-26,2024-Q4,2024-12-03,7,0-14 days,0.0,0.0,churned,2025-11-01,,churned,705
+M0102,Nguyen Eatery,Restaurant,Ontario,Starter,1,pos_integrated,Abigail Shaffer,2024-12-04,2024-Q4,2024-12-20,16,15-30 days,149.0,1788.0,active,,2026-12-04,renewed,697
+M0112,Jones Bistro,Restaurant,British Columbia,Growth,2,manual,Connie Lawrence,2025-01-08,2025-Q1,2025-02-04,27,15-30 days,359.0,4308.0,active,,2027-01-08,renewed,662
+M0142,Caldwell Gym,Fitness,Quebec,Starter,1,manual,Connie Lawrence,2025-03-21,2025-Q1,2025-05-19,59,46+ days,199.0,2388.0,active,,2027-03-21,renewed,590
+M0170,Williams Roasters,Cafe,Ontario,Growth,2,pos_integrated,Connie Lawrence,2025-06-01,2025-Q2,2025-06-03,2,0-14 days,409.0,4908.0,active,,2027-06-01,renewed,518
+M0178,Lewis Outfitters,Retail,Alberta,Growth,5,pos_integrated,Gina Moore,2025-07-04,2025-Q3,2025-07-24,20,15-30 days,539.0,6468.0,active,,2027-07-04,renewed,485
+M0234,Moore Market,Retail,Prairies,Growth,2,pos_integrated,Noah Rhodes,2025-10-27,2025-Q4,2025-11-07,11,0-14 days,459.0,5508.0,active,,2027-10-27,renewed,370
+M0254,Freeman Escape Rooms,Entertainment,Ontario,Growth,1,manual,Daniel Wagner,2025-11-23,2025-Q4,2026-01-10,48,46+ days,299.0,3588.0,active,,2026-11-23,pending,343
+M0256,Mathis Wellness,Salon & Spa,Alberta,Starter,1,pos_integrated,Angie Henderson,2025-11-25,2025-Q4,2025-12-09,14,0-14 days,99.0,1188.0,active,,2026-11-25,pending,341
+M0260,Wise Bakehouse,Cafe,Ontario,Growth,3,pos_integrated,Gina Moore,2025-12-05,2025-Q4,2025-12-08,3,0-14 days,469.0,5628.0,active,,2026-12-05,pending,331
+M0273,Parker Athletics,Fitness,Ontario,Growth,5,pos_integrated,Allison Hill,2026-01-08,2026-Q1,2026-01-17,9,0-14 days,639.0,7668.0,active,,2027-01-08,pending,297
+M0293,Cook Studio,Salon & Spa,Ontario,Growth,1,pos_integrated,Cristian Santos,2026-02-25,2026-Q1,2026-03-12,15,15-30 days,299.0,3588.0,active,,2027-02-25,pending,249
+M0295,Pham Market,Retail,Quebec,Growth,3,manual,Cristian Santos,2026-03-02,2026-Q1,2026-07-17,137,46+ days,469.0,5628.0,active,,2027-03-02,pending,244
+M0314,May Bistro,Restaurant,Ontario,Starter,1,pos_integrated,Abigail Shaffer,2026-03-30,2026-Q1,2026-04-10,11,0-14 days,149.0,1788.0,active,,2027-03-30,pending,216
+M0321,White Market,Retail,Ontario,Growth,4,pos_integrated,Gina Moore,2026-04-06,2026-Q2,2026-05-04,28,15-30 days,579.0,6948.0,active,,2027-04-06,pending,209
+M0345,Evans Goods,Retail,Quebec,Growth,5,pos_integrated,Noah Rhodes,2026-05-22,2026-Q2,2026-06-17,26,15-30 days,539.0,6468.0,active,,2027-05-22,pending,163
+M0350,Fisher Kitchen,Restaurant,British Columbia,Enterprise,35,pos_integrated,Allison Hill,2026-06-07,2026-Q2,2026-06-12,5,0-14 days,2480.0,29760.0,active,,2027-06-07,pending,147
+M0358,Mitchell Outfitters,Retail,Quebec,Starter,1,pos_integrated,Cristian Santos,2026-06-23,2026-Q2,2026-07-07,14,0-14 days,99.0,1188.0,active,,2027-06-23,pending,131
+M0025,Reid Wellness,Salon & Spa,Ontario,Starter,1,manual,Angie Henderson,2024-01-05,2024-Q1,2024-01-31,26,15-30 days,133.39,1600.68,active,,2027-01-05,renewed,1031
+M0026,Diaz Eatery,Restaurant,Ontario,Growth,5,manual,Gina Moore,2024-01-06,2024-Q1,2024-03-27,81,46+ days,589.0,7068.0,active,,2027-01-06,renewed,1030
+M0036,Gray Fitness,Fitness,Ontario,Starter,1,manual,Angie Henderson,2024-02-21,2024-Q1,2024-03-21,29,15-30 days,0.0,0.0,churned,2025-02-01,,churned,984
+M0056,Wright Grill,Restaurant,Ontario,Starter,1,manual,Abigail Shaffer,2024-06-26,2024-Q2,2024-07-13,17,15-30 days,131.11,1573.32,active,,2027-06-26,renewed,858
+M0064,Hicks Gym,Fitness,Prairies,Starter,1,manual,Noah Rhodes,2024-08-04,2024-Q3,2024-08-30,26,15-30 days,199.0,2388.0,active,,2027-08-04,renewed,819
+M0072,James Bistro,Restaurant,Quebec,Growth,2,pos_integrated,Angie Henderson,2024-08-18,2024-Q3,2024-08-25,7,0-14 days,411.86,4942.32,active,,2027-08-18,renewed,805
+M0099,Osborne Athletics,Fitness,Ontario,Growth,2,pos_integrated,Angie Henderson,2024-11-15,2024-Q4,2024-11-20,5,0-14 days,443.0,5316.0,active,,2026-11-15,renewed,716
+M0104,Koch Eatery,Restaurant,Prairies,Growth,5,pos_integrated,Gina Moore,2024-12-19,2024-Q4,2025-01-02,14,0-14 days,539.0,6468.0,active,,2026-12-19,renewed,682
+M0106,Parker Boutique,Retail,Ontario,Growth,3,pos_integrated,Noah Rhodes,2024-12-21,2024-Q4,2025-01-28,38,31-45 days,419.0,5028.0,active,,2026-12-21,renewed,680
+M0107,Brown Arcade,Entertainment,Quebec,Starter,1,pos_integrated,Gina Moore,2024-12-21,2024-Q4,2025-01-07,17,15-30 days,199.0,2388.0,active,,2026-12-21,renewed,680
+M0143,Lewis Bistro,Restaurant,Prairies,Starter,1,manual,Allison Hill,2025-03-24,2025-Q1,2025-04-21,28,15-30 days,0.0,0.0,churned,2026-03-01,,churned,587
+M0147,Kennedy Boutique,Retail,Prairies,Starter,1,pos_integrated,Noah Rhodes,2025-04-04,2025-Q2,2025-04-16,12,0-14 days,149.0,1788.0,active,,2027-04-04,renewed,576
+M0202,Lopez Cafe,Cafe,Ontario,Growth,4,manual,Cristian Santos,2025-08-26,2025-Q3,2025-11-27,93,46+ days,579.0,6948.0,active,,2027-08-26,renewed,432
+M0214,Donovan Eatery,Restaurant,Ontario,Starter,1,manual,Daniel Wagner,2025-09-13,2025-Q3,2025-09-25,12,0-14 days,0.0,0.0,churned,2026-09-01,,churned,414
+M0245,Taylor Escape Rooms,Entertainment,Alberta,Starter,1,pos_integrated,Cristian Santos,2025-11-09,2025-Q4,2025-11-18,9,0-14 days,99.0,1188.0,active,,2026-11-09,pending,357
+M0255,Whitehead Bistro,Restaurant,British Columbia,Starter,1,pos_integrated,Connie Lawrence,2025-11-24,2025-Q4,2025-12-17,23,15-30 days,199.0,2388.0,active,,2026-11-24,pending,342
+M0266,Ware Outfitters,Retail,Ontario,Starter,1,manual,Noah Rhodes,2025-12-16,2025-Q4,2026-01-25,40,31-45 days,99.0,1188.0,active,,2026-12-16,pending,320
+M0268,Gardner Market,Retail,Ontario,Starter,1,manual,Daniel Wagner,2025-12-20,2025-Q4,2026-02-12,54,46+ days,99.0,1188.0,active,,2026-12-20,pending,316
+M0275,Flynn Outfitters,Retail,Ontario,Growth,2,pos_integrated,Angie Henderson,2026-01-14,2026-Q1,2026-01-20,6,0-14 days,359.0,4308.0,active,,2027-01-14,pending,291
+M0288,Cherry Eatery,Restaurant,Ontario,Starter,1,manual,Abigail Shaffer,2026-02-18,2026-Q1,2026-03-03,13,0-14 days,199.0,2388.0,active,,2027-02-18,pending,256
+M0294,Galvan Wellness,Salon & Spa,Ontario,Enterprise,39,manual,Cristian Santos,2026-02-27,2026-Q1,2026-03-29,30,15-30 days,2660.0,31920.0,active,,2027-02-27,pending,247
+M0310,Murphy Roasters,Cafe,Ontario,Growth,3,manual,Cristian Santos,2026-03-21,2026-Q1,2026-04-02,12,0-14 days,419.0,5028.0,active,,2027-03-21,pending,225
+M0340,Beck Goods,Retail,Quebec,Starter,1,pos_integrated,Gina Moore,2026-05-10,2026-Q2,2026-06-07,28,15-30 days,149.0,1788.0,active,,2027-05-10,pending,175
+M0341,Rivera Bistro,Restaurant,British Columbia,Enterprise,10,pos_integrated,Gina Moore,2026-05-12,2026-Q2,2026-06-13,32,31-45 days,1350.0,16200.0,active,,2027-05-12,pending,173
+M0364,Lewis Gym,Fitness,British Columbia,Growth,1,manual,Gina Moore,2026-06-30,2026-Q2,2026-08-01,32,31-45 days,299.0,3588.0,active,,2027-06-30,pending,124
+M0369,Miller Grill,Restaurant,Ontario,Starter,1,manual,Gina Moore,2026-07-08,2026-Q3,,,Not activated,99.0,1188.0,active,,2027-07-08,pending,116
+M0372,Rogers Yoga,Fitness,Quebec,Starter,1,manual,Gina Moore,2026-07-17,2026-Q3,2026-08-11,25,15-30 days,149.0,1788.0,active,,2027-07-17,pending,107
+M0373,Cardenas Arcade,Entertainment,British Columbia,Starter,1,manual,Abigail Shaffer,2026-07-21,2026-Q3,2026-08-13,23,15-30 days,99.0,1188.0,active,,2027-07-21,pending,103
+M0379,Sanchez Spa,Salon & Spa,Atlantic,Enterprise,39,pos_integrated,Cristian Santos,2026-08-10,2026-Q3,2026-08-19,9,0-14 days,2660.0,31920.0,active,,2027-08-10,pending,83
+M0382,Jones Yoga,Fitness,Ontario,Starter,1,pos_integrated,Connie Lawrence,2026-08-13,2026-Q3,2026-08-26,13,0-14 days,199.0,2388.0,active,,2027-08-13,pending,80
+M0392,Rodriguez Escape Rooms,Entertainment,Quebec,Starter,1,manual,Gina Moore,2026-09-06,2026-Q3,2026-10-03,27,15-30 days,99.0,1188.0,active,,2027-09-06,pending,56
+M0394,Thompson Cinema,Entertainment,Ontario,Starter,1,manual,Allison Hill,2026-09-13,2026-Q3,,,Not activated,99.0,1188.0,active,,2027-09-13,pending,49
+M0399,Charles Goods,Retail,Atlantic,Starter,1,manual,Angie Henderson,2026-09-23,2026-Q3,,,Not activated,99.0,1188.0,active,,2027-09-23,pending,39
+M0015,Hensley Roasters,Cafe,British Columbia,Starter,1,manual,Daniel Wagner,2023-11-10,2023-Q4,2023-12-13,33,31-45 days,0.0,0.0,churned,2024-11-01,,churned,1087
+M0017,Bush Kitchen,Restaurant,Alberta,Starter,1,pos_integrated,Daniel Wagner,2023-12-02,2023-Q4,2023-12-23,21,15-30 days,0.0,0.0,churned,2025-12-01,,renewed,1065
+M0032,Lynch Bistro,Restaurant,Quebec,Growth,3,manual,Connie Lawrence,2024-02-04,2024-Q1,2024-05-15,101,46+ days,293.97,3527.64,active,,2027-02-04,renewed,1001
+M0035,Martin Outfitters,Retail,Alberta,Starter,1,manual,Connie Lawrence,2024-02-20,2024-Q1,2024-03-31,40,31-45 days,199.0,2388.0,active,,2027-02-20,renewed,985
+M0069,Conner Lanes,Entertainment,British Columbia,Starter,1,manual,Daniel Wagner,2024-08-15,2024-Q3,2024-09-10,26,15-30 days,0.0,0.0,churned,2025-08-01,,churned,808
+M0077,Smith Outfitters,Retail,Ontario,Starter,1,manual,Noah Rhodes,2024-09-08,2024-Q3,2024-09-21,13,0-14 days,0.0,0.0,churned,2025-09-01,,churned,784
+M0092,Harrell Gym,Fitness,Atlantic,Enterprise,11,pos_integrated,Gina Moore,2024-10-22,2024-Q4,2024-11-08,17,15-30 days,1555.3,18663.6,active,,2027-10-22,renewed,740
+M0133,Chapman Goods,Retail,British Columbia,Starter,1,pos_integrated,Abigail Shaffer,2025-03-04,2025-Q1,2025-03-16,12,0-14 days,149.0,1788.0,active,,2027-03-04,renewed,607
+M0134,Hall Market,Retail,Quebec,Growth,5,manual,Connie Lawrence,2025-03-08,2025-Q1,2025-03-26,18,15-30 days,0.0,0.0,churned,2026-03-01,,churned,603
+M0144,Anderson Fitness,Fitness,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2025-03-28,2025-Q1,2025-04-03,6,0-14 days,99.0,1188.0,active,,2027-03-28,renewed,583
+M0159,Morgan Market,Retail,Ontario,Starter,1,manual,Cristian Santos,2025-05-09,2025-Q2,2025-07-26,78,46+ days,0.0,0.0,churned,2026-05-01,,churned,541
+M0160,Hensley Goods,Retail,Ontario,Enterprise,6,pos_integrated,Daniel Wagner,2025-05-14,2025-Q2,2025-06-15,32,31-45 days,1170.0,14040.0,active,,2027-05-14,renewed,536
+M0168,Callahan Salon,Salon & Spa,Ontario,Starter,1,manual,Daniel Wagner,2025-05-29,2025-Q2,2025-06-19,21,15-30 days,0.0,0.0,churned,2026-05-01,,churned,521
+M0175,Allison Market,Retail,Prairies,Starter,1,manual,Daniel Wagner,2025-06-24,2025-Q2,2025-07-27,33,31-45 days,199.0,2388.0,active,,2027-06-24,renewed,495
+M0207,Zamora Spa,Salon & Spa,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2025-09-03,2025-Q3,2025-09-11,8,0-14 days,149.0,1788.0,active,,2027-09-03,renewed,424
+M0231,Ibarra Cafe,Cafe,Alberta,Growth,3,pos_integrated,Angie Henderson,2025-10-22,2025-Q4,2025-11-07,16,15-30 days,469.0,5628.0,active,,2027-10-22,renewed,375
+M0259,Smith Bakehouse,Cafe,Ontario,Starter,1,manual,Gina Moore,2025-12-05,2025-Q4,2025-12-30,25,15-30 days,149.0,1788.0,active,,2026-12-05,pending,331
+M0331,Fletcher Kitchen,Restaurant,Ontario,Starter,1,pos_integrated,Allison Hill,2026-04-19,2026-Q2,2026-04-25,6,0-14 days,149.0,1788.0,active,,2027-04-19,pending,196
+M0370,Robertson Salon,Salon & Spa,Prairies,Growth,3,manual,Connie Lawrence,2026-07-09,2026-Q3,2026-08-22,44,31-45 days,419.0,5028.0,active,,2027-07-09,pending,115
+M0391,Carrillo Roasters,Cafe,Alberta,Growth,5,pos_integrated,Abigail Shaffer,2026-09-05,2026-Q3,2026-09-21,16,15-30 days,639.0,7668.0,active,,2027-09-05,pending,57
+M0397,Williams Market,Retail,Atlantic,Growth,5,pos_integrated,Abigail Shaffer,2026-09-19,2026-Q3,2026-09-30,11,0-14 days,639.0,7668.0,active,,2027-09-19,pending,43
+M0006,Munoz Bakehouse,Cafe,Quebec,Growth,3,manual,Gina Moore,2023-09-09,2023-Q3,2023-10-12,33,31-45 days,587.94,7055.28,active,,2027-09-09,renewed,1149
+M0007,Roman Goods,Retail,Ontario,Growth,3,pos_integrated,Angie Henderson,2023-09-21,2023-Q3,2023-10-10,19,15-30 days,0.0,0.0,churned,2026-09-01,,renewed,1137
+M0027,Wood Eatery,Restaurant,Alberta,Growth,1,pos_integrated,Abigail Shaffer,2024-01-11,2024-Q1,2024-01-22,11,0-14 days,478.72,5744.64,active,,2027-01-11,renewed,1025
+M0038,Bowman Cafe,Cafe,Alberta,Starter,1,manual,Daniel Wagner,2024-02-26,2024-Q1,2024-03-15,18,15-30 days,0.0,0.0,churned,2026-02-01,,renewed,979
+M0044,Johnson Athletics,Fitness,Quebec,Growth,2,manual,Connie Lawrence,2024-05-03,2024-Q2,2024-06-04,32,31-45 days,596.64,7159.68,active,,2027-05-03,renewed,912
+M0057,Hoffman Yoga,Fitness,Alberta,Enterprise,8,pos_integrated,Allison Hill,2024-06-30,2024-Q2,2024-07-12,12,0-14 days,1511.29,18135.48,active,,2027-06-30,renewed,854
+M0063,Bright Kitchen,Restaurant,Ontario,Starter,1,manual,Allison Hill,2024-08-02,2024-Q3,2024-08-28,26,15-30 days,0.0,0.0,churned,2025-08-01,,churned,821
+M0067,Rodriguez Eatery,Restaurant,Atlantic,Enterprise,35,pos_integrated,Noah Rhodes,2024-08-11,2024-Q3,2024-08-29,18,15-30 days,3152.91,37834.92,active,,2027-08-11,renewed,812
+M0074,Rice Spa,Salon & Spa,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2024-08-29,2024-Q3,2024-09-03,5,0-14 days,0.0,0.0,churned,2026-08-01,,renewed,794
+M0091,Gaines Boutique,Retail,Quebec,Growth,1,pos_integrated,Allison Hill,2024-10-20,2024-Q4,2024-10-28,8,0-14 days,530.84,6370.08,active,,2027-10-20,renewed,742
+M0113,Hodges Lanes,Entertainment,British Columbia,Starter,1,manual,Angie Henderson,2025-01-12,2025-Q1,2025-02-12,31,31-45 days,149.0,1788.0,active,,2027-01-12,renewed,658
+M0126,Carney Market,Retail,Ontario,Starter,1,pos_integrated,Gina Moore,2025-02-10,2025-Q1,2025-03-09,27,15-30 days,199.0,2388.0,active,,2027-02-10,renewed,629
+M0131,Walker Bistro,Restaurant,British Columbia,Growth,2,pos_integrated,Daniel Wagner,2025-02-23,2025-Q1,2025-03-03,8,0-14 days,0.0,0.0,churned,2026-02-01,,churned,616
+M0140,Heath Bistro,Restaurant,Ontario,Growth,5,manual,Daniel Wagner,2025-03-15,2025-Q1,2025-05-03,49,46+ days,589.0,7068.0,active,,2027-03-15,renewed,596
+M0146,Duncan Goods,Retail,Ontario,Enterprise,9,pos_integrated,Angie Henderson,2025-03-31,2025-Q1,2025-04-09,9,0-14 days,1300.0,15600.0,active,,2027-03-31,renewed,580
+M0164,Henderson Studio,Salon & Spa,Atlantic,Enterprise,6,pos_integrated,Gina Moore,2025-05-25,2025-Q2,2025-06-02,8,0-14 days,1170.0,14040.0,active,,2027-05-25,renewed,525
+M0177,Tucker Grill,Restaurant,Prairies,Starter,1,pos_integrated,Gina Moore,2025-06-26,2025-Q2,2025-07-12,16,15-30 days,149.0,1788.0,active,,2027-06-26,renewed,493
+M0222,Walton Studio,Salon & Spa,Ontario,Starter,1,manual,Noah Rhodes,2025-09-30,2025-Q3,2025-10-30,30,15-30 days,99.0,1188.0,active,,2027-09-30,renewed,397
+M0230,Mahoney Studio,Salon & Spa,Ontario,Growth,3,manual,Angie Henderson,2025-10-22,2025-Q4,2026-01-11,81,46+ days,488.49,5861.88,active,,2027-10-22,renewed,375
+M0251,Robbins Athletics,Fitness,Quebec,Starter,1,pos_integrated,Angie Henderson,2025-11-19,2025-Q4,2025-12-01,12,0-14 days,99.0,1188.0,active,,2026-11-19,pending,347
+M0265,Patterson Kitchen,Restaurant,British Columbia,Growth,1,pos_integrated,Angie Henderson,2025-12-14,2025-Q4,2025-12-20,6,0-14 days,349.0,4188.0,active,,2026-12-14,pending,322
+M0303,Walker Spa,Salon & Spa,Quebec,Growth,1,manual,Allison Hill,2026-03-13,2026-Q1,2026-05-09,57,46+ days,349.0,4188.0,active,,2027-03-13,pending,233
+M0327,Dixon Wellness,Salon & Spa,Alberta,Growth,2,manual,Angie Henderson,2026-04-15,2026-Q2,2026-05-30,45,31-45 days,409.0,4908.0,active,,2027-04-15,pending,200
+M0344,Cortez Eatery,Restaurant,Alberta,Starter,1,manual,Daniel Wagner,2026-05-22,2026-Q2,2026-06-23,32,31-45 days,199.0,2388.0,active,,2027-05-22,pending,163
+M0349,Martinez Bistro,Restaurant,Ontario,Starter,1,pos_integrated,Gina Moore,2026-06-06,2026-Q2,2026-06-10,4,0-14 days,199.0,2388.0,active,,2027-06-06,pending,148
+M0361,Pena Bakehouse,Cafe,Ontario,Growth,2,pos_integrated,Abigail Shaffer,2026-06-26,2026-Q2,2026-07-09,13,0-14 days,409.0,4908.0,active,,2027-06-26,pending,128
+M0374,Potter Roasters,Cafe,British Columbia,Growth,4,pos_integrated,Noah Rhodes,2026-07-29,2026-Q3,2026-08-09,11,0-14 days,479.0,5748.0,active,,2027-07-29,pending,95
+M0383,Perry Fitness,Fitness,Ontario,Starter,1,manual,Noah Rhodes,2026-08-24,2026-Q3,,,Not activated,99.0,1188.0,active,,2027-08-24,pending,69
+M0390,Smith Fitness,Fitness,Atlantic,Starter,1,manual,Connie Lawrence,2026-09-05,2026-Q3,2026-09-21,16,15-30 days,199.0,2388.0,active,,2027-09-05,pending,57
+M0393,Coleman Coffee,Cafe,Prairies,Growth,5,pos_integrated,Gina Moore,2026-09-11,2026-Q3,,,Not activated,639.0,7668.0,active,,2027-09-11,pending,51
+M0001,Bernard Coffee,Cafe,Ontario,Starter,1,pos_integrated,Abigail Shaffer,2023-07-12,2023-Q3,2023-07-26,14,0-14 days,0.0,0.0,churned,2024-07-01,,churned,1208
+M0002,Rogers Cinema,Entertainment,Alberta,Starter,1,pos_integrated,Allison Hill,2023-08-07,2023-Q3,2023-08-10,3,0-14 days,199.0,2388.0,active,,2027-08-07,renewed,1182
+M0029,Adams Coffee,Cafe,Quebec,Growth,1,pos_integrated,Connie Lawrence,2024-01-25,2024-Q1,2024-02-23,29,15-30 days,349.0,4188.0,active,,2027-01-25,renewed,1011
+M0051,Rios Bakehouse,Cafe,Quebec,Starter,1,manual,Connie Lawrence,2024-06-10,2024-Q2,2024-07-03,23,15-30 days,0.0,0.0,churned,2025-06-01,,churned,874
+M0079,Maldonado Kitchen,Restaurant,Ontario,Growth,5,pos_integrated,Noah Rhodes,2024-09-09,2024-Q3,2024-09-18,9,0-14 days,666.16,7993.92,active,,2027-09-09,renewed,783
+M0089,Mason Coffee,Cafe,British Columbia,Starter,1,pos_integrated,Angie Henderson,2024-10-13,2024-Q4,2024-10-17,4,0-14 days,149.0,1788.0,active,,2027-10-13,renewed,749
+M0095,Lynch Yoga,Fitness,Ontario,Starter,1,pos_integrated,Gina Moore,2024-10-29,2024-Q4,2024-11-06,8,0-14 days,274.55,3294.6,active,,2027-10-29,renewed,733
+M0098,Ryan Kitchen,Restaurant,Ontario,Growth,1,pos_integrated,Cristian Santos,2024-11-11,2024-Q4,2024-12-25,44,31-45 days,399.0,4788.0,active,,2026-11-11,renewed,720
+M0108,Humphrey Eatery,Restaurant,Quebec,Growth,5,pos_integrated,Angie Henderson,2024-12-24,2024-Q4,2025-01-10,17,15-30 days,794.77,9537.24,active,,2026-12-24,renewed,677
+M0121,Lewis Market,Retail,Quebec,Starter,1,pos_integrated,Angie Henderson,2025-01-27,2025-Q1,2025-02-07,11,0-14 days,99.0,1188.0,active,,2027-01-27,renewed,643
+M0128,Kim Fitness,Fitness,Ontario,Starter,1,manual,Connie Lawrence,2025-02-15,2025-Q1,2025-04-08,52,46+ days,99.0,1188.0,active,,2027-02-15,renewed,624
+M0149,Aguirre Wellness,Salon & Spa,Alberta,Enterprise,6,pos_integrated,Cristian Santos,2025-04-07,2025-Q2,2025-04-30,23,15-30 days,1526.55,18318.6,active,,2027-04-07,renewed,573
+M0162,Lee Coffee,Cafe,Ontario,Growth,5,pos_integrated,Daniel Wagner,2025-05-23,2025-Q2,2025-05-27,4,0-14 days,639.0,7668.0,active,,2027-05-23,renewed,527
+M0167,Ramos Escape Rooms,Entertainment,British Columbia,Starter,1,manual,Cristian Santos,2025-05-29,2025-Q2,2025-06-19,21,15-30 days,199.0,2388.0,active,,2027-05-29,renewed,521
+M0187,Cowan Fitness,Fitness,Ontario,Enterprise,14,pos_integrated,Connie Lawrence,2025-07-31,2025-Q3,2025-08-10,10,0-14 days,2016.34,24196.08,active,,2027-07-31,renewed,458
+M0194,Daniels Bistro,Restaurant,Ontario,Starter,1,manual,Angie Henderson,2025-08-10,2025-Q3,2025-11-23,105,46+ days,199.0,2388.0,active,,2027-08-10,renewed,448
+M0197,Shaw Salon,Salon & Spa,Atlantic,Growth,3,manual,Allison Hill,2025-08-15,2025-Q3,2025-10-20,66,46+ days,0.0,0.0,churned,2026-08-01,,churned,443
+M0212,Silva Kitchen,Restaurant,Ontario,Starter,1,pos_integrated,Noah Rhodes,2025-09-09,2025-Q3,2025-09-17,8,0-14 days,99.0,1188.0,active,,2027-09-09,renewed,418
+M0215,Harris Kitchen,Restaurant,Atlantic,Growth,5,pos_integrated,Daniel Wagner,2025-09-13,2025-Q3,2025-09-30,17,15-30 days,720.74,8648.88,active,,2027-09-13,renewed,414
+M0227,Jones Market,Retail,Quebec,Growth,1,pos_integrated,Abigail Shaffer,2025-10-06,2025-Q4,2025-10-26,20,15-30 days,399.0,4788.0,active,,2027-10-06,renewed,391
+M0229,Baker Kitchen,Restaurant,Prairies,Growth,4,pos_integrated,Angie Henderson,2025-10-17,2025-Q4,2025-11-13,27,15-30 days,727.38,8728.56,active,,2027-10-17,renewed,380
+M0233,Wood Boutique,Retail,Alberta,Starter,1,pos_integrated,Gina Moore,2025-10-25,2025-Q4,2025-11-05,11,0-14 days,199.0,2388.0,active,,2027-10-25,renewed,372
+M0243,Alvarado Boutique,Retail,Ontario,Growth,4,manual,Gina Moore,2025-11-04,2025-Q4,2025-12-17,43,31-45 days,479.0,5748.0,active,,2026-11-04,pending,362
+M0248,Tran Eatery,Restaurant,Ontario,Starter,1,pos_integrated,Gina Moore,2025-11-17,2025-Q4,2025-11-30,13,0-14 days,149.0,1788.0,active,,2026-11-17,pending,349
+M0287,Hancock Gym,Fitness,Alberta,Enterprise,40,manual,Daniel Wagner,2026-02-16,2026-Q1,2026-04-01,44,31-45 days,2700.0,32400.0,active,,2027-02-16,pending,258
+M0298,Adams Athletics,Fitness,Ontario,Starter,1,pos_integrated,Gina Moore,2026-03-05,2026-Q1,2026-03-09,4,0-14 days,149.0,1788.0,active,,2027-03-05,pending,241
+M0311,Lin Bistro,Restaurant,Ontario,Growth,4,pos_integrated,Daniel Wagner,2026-03-21,2026-Q1,2026-04-02,12,0-14 days,479.0,5748.0,active,,2027-03-21,pending,225
+M0318,Crosby Coffee,Cafe,British Columbia,Starter,1,pos_integrated,Cristian Santos,2026-04-04,2026-Q2,2026-04-07,3,0-14 days,149.0,1788.0,active,,2027-04-04,pending,211
+M0329,Ray Grill,Restaurant,Ontario,Growth,4,manual,Connie Lawrence,2026-04-17,2026-Q2,2026-05-23,36,31-45 days,579.0,6948.0,active,,2027-04-17,pending,198
+M0376,Walker Cafe,Cafe,British Columbia,Starter,1,pos_integrated,Daniel Wagner,2026-08-02,2026-Q3,2026-08-11,9,0-14 days,199.0,2388.0,active,,2027-08-02,pending,91
+M0020,Roberts Arcade,Entertainment,Prairies,Growth,5,pos_integrated,Cristian Santos,2023-12-10,2023-Q4,2024-01-20,41,31-45 days,640.83,7689.96,active,,2026-12-10,renewed,1057
+M0022,Hall Lanes,Entertainment,Alberta,Starter,1,manual,Gina Moore,2023-12-11,2023-Q4,2024-02-19,70,46+ days,122.5,1470.0,active,,2026-12-11,renewed,1056
+M0047,Clark Kitchen,Restaurant,Ontario,Enterprise,34,pos_integrated,Noah Rhodes,2024-06-04,2024-Q2,2024-06-11,7,0-14 days,3549.13,42589.56,active,,2027-06-04,renewed,880
+M0049,Walter Athletics,Fitness,Ontario,Starter,1,pos_integrated,Allison Hill,2024-06-07,2024-Q2,2024-06-30,23,15-30 days,149.0,1788.0,active,,2027-06-07,renewed,877
+M0050,Edwards Boutique,Retail,Ontario,Growth,4,pos_integrated,Noah Rhodes,2024-06-09,2024-Q2,2024-06-13,4,0-14 days,606.48,7277.76,active,,2027-06-09,renewed,875
+M0053,Rocha Kitchen,Restaurant,Ontario,Starter,1,manual,Cristian Santos,2024-06-18,2024-Q2,2024-07-20,32,31-45 days,129.03,1548.36,active,,2027-06-18,renewed,866
+M0054,Ellis Kitchen,Restaurant,Quebec,Starter,1,manual,Abigail Shaffer,2024-06-19,2024-Q2,2024-08-11,53,46+ days,0.0,0.0,churned,2025-06-01,,churned,865
+M0084,Graham Studio,Salon & Spa,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2024-09-27,2024-Q3,2024-10-09,12,0-14 days,0.0,0.0,churned,2025-09-01,,churned,765
+M0090,White Grill,Restaurant,British Columbia,Starter,1,manual,Allison Hill,2024-10-20,2024-Q4,2024-12-02,43,31-45 days,102.19,1226.28,active,,2027-10-20,renewed,742
+M0118,Baker Bistro,Restaurant,Alberta,Enterprise,38,pos_integrated,Allison Hill,2025-01-19,2025-Q1,2025-01-22,3,0-14 days,2839.66,34075.92,active,,2027-01-19,renewed,651
+M0119,Brennan Athletics,Fitness,Quebec,Growth,3,pos_integrated,Allison Hill,2025-01-24,2025-Q1,2025-02-06,13,0-14 days,635.36,7624.32,active,,2027-01-24,renewed,646
+M0123,Blair Market,Retail,Ontario,Starter,1,manual,Angie Henderson,2025-02-03,2025-Q1,2025-03-10,35,31-45 days,0.0,0.0,churned,2026-02-01,,churned,636
+M0150,Lee Roasters,Cafe,Ontario,Starter,1,manual,Daniel Wagner,2025-04-10,2025-Q2,2025-05-13,33,31-45 days,0.0,0.0,churned,2026-04-01,,churned,570
+M0154,Daniel Lanes,Entertainment,Alberta,Growth,1,manual,Gina Moore,2025-04-23,2025-Q2,2025-06-01,39,31-45 days,353.64,4243.68,active,,2027-04-23,renewed,557
+M0165,Ramirez Goods,Retail,Alberta,Growth,5,pos_integrated,Noah Rhodes,2025-05-25,2025-Q2,2025-05-28,3,0-14 days,689.72,8276.64,active,,2027-05-25,renewed,525
+M0180,Brown Coffee,Cafe,British Columbia,Starter,1,pos_integrated,Connie Lawrence,2025-07-06,2025-Q3,2025-08-06,31,31-45 days,199.0,2388.0,active,,2027-07-06,renewed,483
+M0236,Warner Boutique,Retail,Quebec,Starter,1,manual,Connie Lawrence,2025-10-27,2025-Q4,2026-04-24,179,46+ days,66.25,795.0,active,,2027-10-27,renewed,370
+M0250,Jacobs Eatery,Restaurant,British Columbia,Growth,1,manual,Angie Henderson,2025-11-19,2025-Q4,2026-04-08,140,46+ days,299.0,3588.0,active,,2026-11-19,pending,347
+M0261,Walsh Bistro,Restaurant,Ontario,Growth,3,pos_integrated,Noah Rhodes,2025-12-10,2025-Q4,2025-12-27,17,15-30 days,419.0,5028.0,active,,2026-12-10,pending,326
+M0281,Deleon Bistro,Restaurant,Ontario,Growth,3,pos_integrated,Daniel Wagner,2026-01-30,2026-Q1,2026-02-09,10,0-14 days,519.0,6228.0,active,,2027-01-30,pending,275
+M0304,Velasquez Spa,Salon & Spa,Ontario,Starter,1,manual,Allison Hill,2026-03-15,2026-Q1,2026-04-03,19,15-30 days,149.0,1788.0,active,,2027-03-15,pending,231
+M0315,Ross Bakehouse,Cafe,Ontario,Starter,1,manual,Cristian Santos,2026-03-30,2026-Q1,2026-05-05,36,31-45 days,149.0,1788.0,active,,2027-03-30,pending,216
+M0324,Chandler Wellness,Salon & Spa,Quebec,Starter,1,pos_integrated,Abigail Shaffer,2026-04-12,2026-Q2,2026-04-21,9,0-14 days,199.0,2388.0,active,,2027-04-12,pending,203
+M0336,Harmon Kitchen,Restaurant,British Columbia,Growth,4,manual,Allison Hill,2026-05-05,2026-Q2,2026-06-06,32,31-45 days,529.0,6348.0,active,,2027-05-05,pending,180
+M0342,Edwards Cinema,Entertainment,Ontario,Starter,1,manual,Angie Henderson,2026-05-13,2026-Q2,2026-06-01,19,15-30 days,149.0,1788.0,active,,2027-05-13,pending,172
+M0355,Turner Eatery,Restaurant,Ontario,Starter,1,manual,Abigail Shaffer,2026-06-21,2026-Q2,2026-07-16,25,15-30 days,99.0,1188.0,active,,2027-06-21,pending,133
+M0359,Jordan Bistro,Restaurant,Ontario,Starter,1,manual,Daniel Wagner,2026-06-24,2026-Q2,2026-07-08,14,0-14 days,199.0,2388.0,active,,2027-06-24,pending,130
+M0365,Kennedy Eatery,Restaurant,Ontario,Growth,2,manual,Gina Moore,2026-07-01,2026-Q3,2026-08-14,44,31-45 days,359.0,4308.0,active,,2027-07-01,pending,123
+M0366,Santana Cafe,Cafe,Quebec,Growth,4,pos_integrated,Connie Lawrence,2026-07-03,2026-Q3,2026-07-17,14,0-14 days,529.0,6348.0,active,,2027-07-03,pending,121
+M0381,Atkinson Kitchen,Restaurant,Quebec,Starter,1,pos_integrated,Connie Lawrence,2026-08-13,2026-Q3,2026-08-18,5,0-14 days,199.0,2388.0,active,,2027-08-13,pending,80

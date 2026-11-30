@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  pipeline:
+    name: Build and test pipeline (DuckDB)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lint
+        run: ruff check generator scripts src
+      - name: Generate synthetic data
+        run: python generator/generate_loyaltyco.py
+      - name: Load bronze
+        run: python scripts/load_local_duckdb.py
+      - name: dbt build (models + tests)
+        working-directory: dbt
+        run: dbt build --profiles-dir . --target local
+      - name: Export gold
+        run: python scripts/export_gold.py --source local
+      - name: Reverse ETL dry run
+        run: python src/reverse_etl/push_to_salesforce.py --from-parquet data/gold/mart_merchant_health.parquet
+
+  site:
+    name: Build Evidence site
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - run: npm run sources
+      - run: npm run build

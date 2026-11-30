@@ -1,0 +1,39 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Reproducible from the generator (seeded), so not committed
+data/raw/
+data/ground_truth/
+data/loyaltylens.duckdb
+data/loyaltylens.duckdb.wal
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+
+# Databricks bundle
+.databricks/
+
+# Secrets
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+
+# Tooling caches and logs
+.ruff_cache/
+*.log
+dbt/.user.yml
+
+# Derived from dbt (the site CSVs in site/sources/ are the committed copy)
+data/gold/
+
+# Claude Code (personal tooling, not part of the project)
+.claude/

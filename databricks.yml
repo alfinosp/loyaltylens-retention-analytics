@@ -1,0 +1,28 @@
+# Databricks Asset Bundle: deploys the LoyaltyLens job (ingest -> dbt -> reverse ETL)
+# Auth comes from DATABRICKS_HOST / DATABRICKS_TOKEN (locally or in GitHub Actions).
+bundle:
+  name: loyaltylens
+
+include:
+  - resources/*.yml
+
+sync:
+  exclude:      # only src/ and dbt/ are needed on the workspace
+    - site/**
+    - data/**
+    - generator/**
+    - docs/**
+
+variables:
+  catalog:
+    description: Unity Catalog catalog that holds raw / bronze / silver / gold
+    default: loyaltylens
+  warehouse_id:
+    description: SQL warehouse used by the dbt task (Free Edition has one serverless warehouse)
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production

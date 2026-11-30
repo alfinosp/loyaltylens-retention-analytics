@@ -1,0 +1,75 @@
+merchant_id,merchant_name,plan_tier,industry,account_manager,next_renewal_date,days_to_renewal,current_mrr,arr_up_for_renewal,health_score,health_tier,renewal_risk,primary_risk_driver,recommended_action,has_cancellation_request,scored_as_of
+M0249,Nelson Lanes,Enterprise,Entertainment,Allison Hill,2026-11-18,17,2610.0,31320.0,76.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0257,Davis Spa,Growth,Salon & Spa,Connie Lawrence,2026-12-02,31,299.0,3588.0,33.0,At Risk,High,Support friction,"Escalate tickets, exec call",True,2026-11-01
+M0114,Cannon Cinema,Starter,Entertainment,Angie Henderson,2027-01-15,75,99.0,1188.0,98.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0108,Humphrey Eatery,Growth,Restaurant,Angie Henderson,2026-12-24,53,794.77,9537.24,80.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0098,Ryan Kitchen,Growth,Restaurant,Cristian Santos,2026-11-11,10,399.0,4788.0,89.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0243,Alvarado Boutique,Growth,Retail,Gina Moore,2026-11-04,3,479.0,5748.0,67.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0247,Rodriguez Goods,Growth,Retail,Angie Henderson,2026-11-13,12,539.0,6468.0,88.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0271,Hernandez Bistro,Starter,Restaurant,Abigail Shaffer,2026-12-31,60,99.0,1188.0,98.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0117,Pierce Wellness,Growth,Salon & Spa,Allison Hill,2027-01-17,77,529.0,6348.0,74.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0111,Tucker Yoga,Growth,Fitness,Daniel Wagner,2027-01-05,65,359.0,4308.0,91.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0270,Aguilar Yoga,Growth,Fitness,Noah Rhodes,2026-12-29,58,459.0,5508.0,52.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0246,Wilson Kitchen,Growth,Restaurant,Angie Henderson,2026-11-12,11,539.0,6468.0,29.0,At Risk,High,Low portal engagement,Portal training / QBR,True,2026-11-01
+M0252,Harris Bistro,Starter,Restaurant,Angie Henderson,2026-11-19,18,199.0,2388.0,14.0,At Risk,High,Support friction,"Escalate tickets, exec call",True,2026-11-01
+M0116,Alvarez Eatery,Growth,Restaurant,Allison Hill,2027-01-17,77,349.0,4188.0,74.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0272,Anderson Goods,Starter,Retail,Cristian Santos,2027-01-01,61,99.0,1188.0,90.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0242,Evans Coffee,Growth,Cafe,Cristian Santos,2026-11-04,3,529.0,6348.0,70.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0280,Garcia Athletics,Growth,Fitness,Gina Moore,2027-01-25,85,349.0,4188.0,97.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0258,Hill Cafe,Starter,Cafe,Gina Moore,2026-12-05,34,99.0,1188.0,65.0,Watch,Medium,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0263,Figueroa Grill,Enterprise,Restaurant,Noah Rhodes,2026-12-12,41,1620.0,19440.0,84.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0103,Hickman Boutique,Growth,Retail,Abigail Shaffer,2026-12-07,36,299.0,3588.0,68.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0253,Walters Grill,Growth,Restaurant,Cristian Santos,2026-11-22,21,349.0,4188.0,68.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0279,Wright Eatery,Growth,Restaurant,Abigail Shaffer,2027-01-20,80,639.0,7668.0,82.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0019,Perez Arcade,Enterprise,Entertainment,Gina Moore,2026-12-05,34,2942.66,35311.92,93.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0122,Ryan Roasters,Growth,Cafe,Abigail Shaffer,2027-01-29,89,594.64,7135.68,84.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0278,Clark Wellness,Growth,Salon & Spa,Noah Rhodes,2027-01-19,79,459.0,5508.0,79.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0024,Ramirez Boutique,Starter,Retail,Allison Hill,2026-12-20,49,199.0,2388.0,73.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0262,Green Eatery,Starter,Restaurant,Abigail Shaffer,2026-12-10,39,199.0,2388.0,85.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0112,Jones Bistro,Growth,Restaurant,Connie Lawrence,2027-01-08,68,359.0,4308.0,83.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0254,Freeman Escape Rooms,Growth,Entertainment,Daniel Wagner,2026-11-23,22,299.0,3588.0,87.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0260,Wise Bakehouse,Growth,Cafe,Gina Moore,2026-12-05,34,469.0,5628.0,80.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0259,Smith Bakehouse,Starter,Cafe,Gina Moore,2026-12-05,34,149.0,1788.0,46.0,Watch,Medium,Support friction,"Escalate tickets, exec call",True,2026-11-01
+M0274,Nolan Goods,Starter,Retail,Noah Rhodes,2027-01-09,69,149.0,1788.0,87.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0264,Arnold Boutique,Starter,Retail,Angie Henderson,2026-12-14,43,149.0,1788.0,73.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0240,Smith Cinema,Enterprise,Entertainment,Allison Hill,2026-11-03,2,2520.0,30240.0,79.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0267,Mckee Bakehouse,Starter,Cafe,Allison Hill,2026-12-17,46,199.0,2388.0,95.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0097,Farmer Yoga,Starter,Fitness,Cristian Santos,2026-11-09,8,149.0,1788.0,75.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0101,Smith Goods,Starter,Retail,Angie Henderson,2026-11-26,25,149.0,1788.0,98.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0028,Clark Gym,Enterprise,Fitness,Daniel Wagner,2027-01-24,84,2647.24,31766.88,86.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0269,Davenport Wellness,Starter,Salon & Spa,Daniel Wagner,2026-12-21,50,99.0,1188.0,64.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0277,Nolan Escape Rooms,Starter,Entertainment,Cristian Santos,2027-01-18,78,99.0,1188.0,65.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0250,Jacobs Eatery,Growth,Restaurant,Angie Henderson,2026-11-19,18,299.0,3588.0,36.0,At Risk,High,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0118,Baker Bistro,Enterprise,Restaurant,Allison Hill,2027-01-19,79,2839.66,34075.92,88.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0020,Roberts Arcade,Growth,Entertainment,Cristian Santos,2026-12-10,39,640.83,7689.96,86.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0022,Hall Lanes,Starter,Entertainment,Gina Moore,2026-12-11,40,122.5,1470.0,83.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0261,Walsh Bistro,Growth,Restaurant,Noah Rhodes,2026-12-10,39,419.0,5028.0,30.0,At Risk,High,Support friction,"Escalate tickets, exec call",True,2026-11-01
+M0119,Brennan Athletics,Growth,Fitness,Allison Hill,2027-01-24,84,635.36,7624.32,100.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0265,Patterson Kitchen,Growth,Restaurant,Angie Henderson,2026-12-14,43,349.0,4188.0,69.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0027,Wood Eatery,Growth,Restaurant,Abigail Shaffer,2027-01-11,71,478.72,5744.64,85.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0251,Robbins Athletics,Starter,Fitness,Angie Henderson,2026-11-19,18,99.0,1188.0,98.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0113,Hodges Lanes,Starter,Entertainment,Angie Henderson,2027-01-12,72,149.0,1788.0,89.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0245,Taylor Escape Rooms,Starter,Entertainment,Cristian Santos,2026-11-09,8,99.0,1188.0,75.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0099,Osborne Athletics,Growth,Fitness,Angie Henderson,2026-11-15,14,443.0,5316.0,45.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0268,Gardner Market,Starter,Retail,Daniel Wagner,2026-12-20,49,99.0,1188.0,68.0,Watch,Medium,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0266,Ware Outfitters,Starter,Retail,Noah Rhodes,2026-12-16,45,99.0,1188.0,30.0,At Risk,High,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0104,Koch Eatery,Growth,Restaurant,Gina Moore,2026-12-19,48,539.0,6468.0,95.0,Healthy,Low,Support friction,"Escalate tickets, exec call",False,2026-11-01
+M0106,Parker Boutique,Growth,Retail,Noah Rhodes,2026-12-21,50,419.0,5028.0,53.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0255,Whitehead Bistro,Starter,Restaurant,Connie Lawrence,2026-11-24,23,199.0,2388.0,79.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0026,Diaz Eatery,Growth,Restaurant,Gina Moore,2027-01-06,66,589.0,7068.0,47.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0107,Brown Arcade,Starter,Entertainment,Gina Moore,2026-12-21,50,199.0,2388.0,79.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0109,Arroyo Arcade,Starter,Entertainment,Noah Rhodes,2027-01-01,61,149.0,1788.0,100.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0096,Hernandez Eatery,Starter,Restaurant,Abigail Shaffer,2026-11-07,6,71.96,863.52,88.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0248,Tran Eatery,Starter,Restaurant,Gina Moore,2026-11-17,16,149.0,1788.0,82.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0016,Ray Eatery,Growth,Restaurant,Cristian Santos,2026-12-01,30,349.0,4188.0,94.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0276,Valencia Yoga,Starter,Fitness,Daniel Wagner,2027-01-15,75,149.0,1788.0,57.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0029,Adams Coffee,Growth,Cafe,Connie Lawrence,2027-01-25,85,349.0,4188.0,78.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0121,Lewis Market,Starter,Retail,Angie Henderson,2027-01-27,87,99.0,1188.0,69.0,Watch,Medium,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0241,Montoya Eatery,Starter,Restaurant,Allison Hill,2026-11-04,3,199.0,2388.0,87.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0244,Mcmillan Cafe,Starter,Cafe,Noah Rhodes,2026-11-08,7,99.0,1188.0,100.0,Healthy,Low,Declining gift card sales,POS check + gift card promo,False,2026-11-01
+M0102,Nguyen Eatery,Starter,Restaurant,Abigail Shaffer,2026-12-04,33,149.0,1788.0,72.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0275,Flynn Outfitters,Growth,Retail,Angie Henderson,2027-01-14,74,359.0,4308.0,80.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0256,Mathis Wellness,Starter,Salon & Spa,Angie Henderson,2026-11-25,24,99.0,1188.0,75.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0120,Henderson Kitchen,Starter,Restaurant,Abigail Shaffer,2027-01-25,85,199.0,2388.0,94.0,Healthy,Low,Slow time-to-value,Re-onboarding session,False,2026-11-01
+M0273,Parker Athletics,Growth,Fitness,Allison Hill,2027-01-08,68,639.0,7668.0,82.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01
+M0025,Reid Wellness,Starter,Salon & Spa,Angie Henderson,2027-01-05,65,133.39,1600.68,72.0,Healthy,Low,Low portal engagement,Portal training / QBR,False,2026-11-01

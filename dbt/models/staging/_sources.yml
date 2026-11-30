@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: Raw extracts from LoyaltyCo source systems, landed as Delta tables by src/ingest/load_bronze.py.
+    schema: bronze
+    tables:
+      - name: merchants
+        description: CRM account export (one row per merchant).
+      - name: contracts
+        description: Annual subscription contracts. Churn can only happen at contract end.
+      - name: invoices
+        description: Monthly subscription invoices (billing system). Source of truth for MRR.
+      - name: daily_activity
+        description: Daily gift card and loyalty activity per merchant from the processing platform.
+      - name: portal_sessions
+        description: Merchant portal login sessions (product analytics).
+      - name: support_tickets
+        description: Support desk tickets with optional CSAT.
