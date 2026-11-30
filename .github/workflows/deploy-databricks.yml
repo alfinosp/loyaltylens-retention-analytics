@@ -8,6 +8,9 @@ on:
 
 jobs:
   deploy:
+    # Skipped unless the repo variable DATABRICKS_DEPLOY is set to "true"
+    # (needs secrets DATABRICKS_HOST, DATABRICKS_TOKEN, DATABRICKS_WAREHOUSE_ID).
+    if: ${{ vars.DATABRICKS_DEPLOY == 'true' }}
     runs-on: ubuntu-latest
     environment: prod
     env:
